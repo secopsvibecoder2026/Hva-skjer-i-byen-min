@@ -1,19 +1,21 @@
 {
   "events": [
     {
-      "id": "scrape-gen-julemarked-og-gjenbruksjuleverksted-2026-11-29",
-      "title": "Julemarked og gjenbruksjuleverksted",
-      "description": "Bygdetunet, venneforeningen og næringsforeningen ønsker velkommen til en koselig førjulsdag første søndagen i advent. Det blir utendørs julemarked og åpen kafé med blant annet julegrøt. Bygdetunet arrangerer også gjenbruksjuleverksted inne på Sandmo. Velkommen!",
-      "date": "2026-11-29",
-      "time": "13:00",
+      "id": "scrape-gen-historiske-julekonserter-2026-12-07",
+      "title": "Historiske julekonserter",
+      "description": "Hør historien bak de gamle julesangene på den historiske julekonserten \"Jeg synger julekvad\" i Skolestua på Aurskog-Høland Bygdetun. Åpen kafè i lærerrommet fra kl 17.30. Velkommen!",
+      "date": "2026-12-07",
+      "time": "18:00",
       "endTime": null,
-      "location": "Aurskog-Høland bygdetun",
-      "categories": [],
+      "location": "Aurskog-Høland bygdetun Skolestua",
+      "categories": [
+        "konsert"
+      ],
       "priceFrom": null,
       "currency": null,
-      "ticketUrl": "//mia.no/ahbygdetun/julemarked-og-gjenbruksjuleverksted-pa-bygdetunet",
-      "affiliateUrl": "//mia.no/ahbygdetun/julemarked-og-gjenbruksjuleverksted-pa-bygdetunet?ref=hvaSkjerIByenMin",
-      "imageUrl": "https://ems.dimu.org/image/069EGMCN4Yw8Y?dimension=600x600",
+      "ticketUrl": "//mia.no/ahbygdetun/historiske-julekonserter",
+      "affiliateUrl": "//mia.no/ahbygdetun/historiske-julekonserter?ref=hvaSkjerIByenMin",
+      "imageUrl": "https://ems.dimu.org/image/069ELk9YL2GgB?dimension=600x600",
       "imageEmoji": "🎪",
       "sponsored": false,
       "featured": false,
@@ -64,7 +66,7 @@
   "meta": {
     "city": "aurskog-holand",
     "count": 3,
-    "fetchedAt": "2026-11-29T13:57:49.205Z",
+    "fetchedAt": "2026-11-30T16:34:24.323Z",
     "sources": {
       "ticketmaster": 3,
       "scrape": 1
