@@ -15,7 +15,7 @@
       "currency": null,
       "ticketUrl": "//mia.no/ahbygdetun/historiske-julekonserter",
       "affiliateUrl": "//mia.no/ahbygdetun/historiske-julekonserter?ref=hvaSkjerIByenMin",
-      "imageUrl": "https://ems.dimu.org/image/069ELk9YL2GgB?dimension=600x600",
+      "imageUrl": "https://ems.dimu.org/image/069ENsfNQxLJ3?dimension=600x600",
       "imageEmoji": "🎪",
       "sponsored": false,
       "featured": false,
@@ -66,7 +66,7 @@
   "meta": {
     "city": "aurskog-holand",
     "count": 3,
-    "fetchedAt": "2026-11-30T16:34:24.323Z",
+    "fetchedAt": "2026-12-01T23:27:20.763Z",
     "sources": {
       "ticketmaster": 3,
       "scrape": 1

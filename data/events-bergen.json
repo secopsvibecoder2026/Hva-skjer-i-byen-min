@@ -284,6 +284,28 @@
       "source": "ticketmaster"
     },
     {
+      "id": "tm-Z698xZb_Z16vb8C3ve",
+      "title": "Beyond the Gates XV - 4 Day Festival Pass SILVER",
+      "description": "Beyond the Gates returns to Grieghallen in Bergen from 28 to 31 July 2027 for four nights celebrating 40 years of Norwegian black metal. Titled Once Upon a Time in Norway..., the festival's 15th anniversary brings together pioneers and newer bands from across the country. From the early scenes in Oslo and Bergen to Trondheim's Nidrosian underground, the programme traces the history of Norwegian black metal through the bands that shaped it and those carrying it forward. The SILVER pass includes all concerts held in Grieghallen. Changes might occur - no refunds. Event start : 17:30 Doors: 16:30 Age limit : 18 Companion : Full price HC : Yes Parkering: Yes For more information see www.beyondthegates.no and Facebook.",
+      "date": "2027-07-28",
+      "time": "00:00",
+      "endTime": null,
+      "location": "Grieghallen & USF Verftet, Bergen",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/beyond-the-gates-xv-4-day-festival-pass-silver-tickets/1610392042?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/beyond-the-gates-xv-4-day-festival-pass-silver-tickets/1610392042?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/882/64e07d9b-e5e9-45a5-a054-b5e8c64bc882_TABLET_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
       "id": "tm-Z698xZb_Z1kOo0vbd",
       "title": "Beyond the Gates XV - Grieghallen Wednesday",
       "description": "Beyond the Gates opens its 15th anniversary edition at Grieghallen in Bergen on Wednesday, 28 July 2027, with Satyricon headlining. Titled Once Upon a Time in Norway, the anniversary celebrates four decades of Norwegian black metal. This day ticket grants admission to Wednesday's concerts at Grieghallen. Changes might occur- no refunds. Event start : 17:30 Doors : 16.30 Age Limit: 18 år For more information see www.beyondthegates.no and Facebook.",
@@ -459,10 +481,10 @@
   ],
   "meta": {
     "city": "bergen",
-    "count": 21,
-    "fetchedAt": "2026-11-30T16:33:57.666Z",
+    "count": 22,
+    "fetchedAt": "2026-12-01T23:26:52.294Z",
     "sources": {
-      "ticketmaster": 21,
+      "ticketmaster": 22,
       "scrape": 0
     }
   }
