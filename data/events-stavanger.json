@@ -42,14 +42,36 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1kb607Z4",
+      "title": "Vaulen Open Air | Saturday Pass",
+      "description": null,
+      "date": "2027-06-12",
+      "time": "00:00",
+      "endTime": null,
+      "location": "Stavanger",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/vaulen-open-air-%7C-saturday-pass-tickets/607904015?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/vaulen-open-air-%7C-saturday-pass-tickets/607904015?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/1a6/3b9ed360-0630-46b8-937b-6b16a5ebc1a6_TABLET_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "stavanger",
-    "count": 2,
-    "fetchedAt": "2026-12-01T23:26:56.516Z",
+    "count": 3,
+    "fetchedAt": "2026-12-03T04:35:07.481Z",
     "sources": {
-      "ticketmaster": 2,
+      "ticketmaster": 3,
       "scrape": 0
     }
   }

@@ -1,10 +1,10 @@
 {
   "events": [
     {
-      "id": "scrape-gen-f-rjulskos-med-norsk-ballettinstitutt-2026-12-01",
+      "id": "scrape-gen-f-rjulskos-med-norsk-ballettinstitutt-2026-12-03",
       "title": "Førjulskos med Norsk Ballettinstitutt",
-      "description": "1. des. – 3. des.\n2 forestillinger",
-      "date": "2026-12-01",
+      "description": "Torsdag 3. desember\nkl. 17.30",
+      "date": "2026-12-03",
       "time": null,
       "endTime": null,
       "location": "Lillestrøm",
@@ -1497,8 +1497,8 @@
       "source": "scrape"
     },
     {
-      "id": "scrape-gen-hanne-s-rv-g-hyller-dolly-parton-2027-10-15",
-      "title": "Hanne Sørvåg hyller Dolly Parton",
+      "id": "scrape-gen-hanne-s-rvaag-hyller-dolly-parton-2027-10-15",
+      "title": "Hanne Sørvaag hyller Dolly Parton",
       "description": "Fredag 15. oktober 2027\nkl. 19.00",
       "date": "2027-10-15",
       "time": null,
@@ -1507,8 +1507,8 @@
       "categories": [],
       "priceFrom": null,
       "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18261-hanne-sorvag-hyller-dolly-parton/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18261-hanne-sorvag-hyller-dolly-parton/?ref=hvaSkjerIByenMin",
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18261-hanne-sorvaag-hyller-dolly-parton/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18261-hanne-sorvaag-hyller-dolly-parton/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -1618,7 +1618,7 @@
   "meta": {
     "city": "lillestrom",
     "count": 82,
-    "fetchedAt": "2026-12-01T23:27:06.728Z",
+    "fetchedAt": "2026-12-03T04:35:25.308Z",
     "sources": {
       "ticketmaster": 0,
       "scrape": 88
