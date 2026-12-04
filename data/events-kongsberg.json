@@ -1,12 +1,33 @@
 {
-  "events": [],
+  "events": [
+    {
+      "id": "tm-Z698xZb_Z1kGAQdPf",
+      "title": "Gamle Norge pass 2027",
+      "description": null,
+      "date": "2027-07-07",
+      "time": "00:00",
+      "endTime": null,
+      "location": "Kongsberg",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/gamle-norge-pass-2027-tickets/305683954?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/gamle-norge-pass-2027-tickets/305683954?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    }
+  ],
   "meta": {
     "city": "kongsberg",
-    "count": 0,
-    "fetchedAt": "2026-07-02T08:11:00.005Z",
+    "count": 1,
+    "fetchedAt": "2026-12-04T05:43:44.716Z",
     "sources": {
       "ticketmaster": 1,
-      "eventbrite": 0,
       "scrape": 0
     }
   }
