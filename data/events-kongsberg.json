@@ -15,7 +15,7 @@
       "currency": null,
       "ticketUrl": "https://www.ticketmaster.no/event/gamle-norge-pass-2027-tickets/305683954?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/gamle-norge-pass-2027-tickets/305683954?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_LANDSCAPE_16_9.jpg",
+      "imageUrl": "https://s1.ticketm.net/dam/a/1fd/f321b248-e396-4290-9e85-2123d5d8a1fd_RETINA_LANDSCAPE_16_9.jpg",
       "imageEmoji": "🎵",
       "sponsored": false,
       "featured": false,
@@ -25,7 +25,7 @@
   "meta": {
     "city": "kongsberg",
     "count": 1,
-    "fetchedAt": "2026-12-04T05:43:44.716Z",
+    "fetchedAt": "2026-12-05T13:59:58.383Z",
     "sources": {
       "ticketmaster": 1,
       "scrape": 0

@@ -1,49 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z1kvt7-_N",
-      "title": "Triathlon Tickets | Spårtsklubben podder jula inn!",
-      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
-      "date": "2026-12-04",
-      "time": "00:00",
-      "endTime": null,
-      "location": "Sentrum Scene, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/triathlon-tickets-%7C-spartsklubben-podder-jula-inn-tickets/69121663?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/triathlon-tickets-%7C-spartsklubben-podder-jula-inn-tickets/69121663?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/47f/eaec5dca-a4f1-48e2-a09c-b2e4d2dfb47f_RETINA_PORTRAIT_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z1kPZvP_3",
-      "title": "Spårtsklubben podder jula inn!",
-      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
-      "date": "2026-12-04",
-      "time": "19:30",
-      "endTime": null,
-      "location": "Sentrum Scene, Oslo",
-      "categories": [
-        "teater"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/spartsklubben-podder-jula-inn-tickets/940065652?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/spartsklubben-podder-jula-inn-tickets/940065652?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/b6c/f76e3604-023c-400c-87bd-acd14ff08b6c_TABLET_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎭",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16v3pG9Cd",
       "title": "Julesalmekveld",
       "description": "Julesalmekveld Med Bjørn Tomren, Tord Gustavsen, Beate S. Lech og Maria Mohn Konferansier: Erik Hillestad Det er syv år siden dette ensemblet samlet seg i Kulturkirken Jakob for å skape en helt unik konsertopplevelse -- hvor tre av landets mest distinkte sangere har valgt ut julesalmene de liker aller best -- og fremfører dem sammen med Tord Gustavsen og hans kvartett. Det blir allsang til et helt unikt akkompagnement. Og det blir en stemningsfull kveld -- en høytid -- som kommer til å bære deg -- og noen du er glad i -- inn i jula og videre. OM DE MEDVIRKENDE Bjørn Tomren er artist, låtskriver og vokalutøver fra Tomrefjord. Kjent fra blant annet fra jodle- og trekkspillduoen Polkabjørn & Kleine Heine og bandet Kniven På Strupen med Ole Paus. I 2017 deltok han på verdensmesterskapet i strupesang i Tuva, og fikk en bronsehest. Tord Gustavsen er en av landets mest hørte og særpregede pianister. Han har gjort seg bemerket i en rekke konstellasjoner og formater som en melodisk, søkende og lyttende kunstner. På denne konserten har han med seg en kvartett musikere fra øverste hylle av norsk improvisert musikk. Beate S. Lech er kanskje best kjent fra sitt eget band Beady Belle, men har lenge hatt et nært forhold til både salmer og religiøse folketoner. Maria Mohn er en norsk sanger fra Fredrikstad som har gjort seg bemerket både på teaterscener og på klubber og kulturhus. Hun har de siste årene gitt ut to plater på Kirkelig Kulturverksted. Den siste med tolkninger av Erik Hillestads tekster. Erik Hillestad grunnla Kirkelig Kulturverksted i 1974 og har siden vært en stillfarende bauta i norsk musikkbransje -- som direktør, som plateprodusent og som tekstforfatter. Tider Dørene åpner klokken 18:00 Konsert 19:00",
@@ -73,14 +30,14 @@
       "endTime": null,
       "location": "Oslo Spektrum, Oslo",
       "categories": [
-        "teater"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
       "ticketUrl": "https://www.ticketmaster.no/event/julestemning-med-lise-davidsen-tickets/812123645?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/julestemning-med-lise-davidsen-tickets/812123645?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/a/1ee/bb534a06-c4c9-4ccf-93bf-2da117fd61ee_SOURCE",
-      "imageEmoji": "🎭",
+      "imageEmoji": "🎵",
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
@@ -957,12 +914,54 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-LvZ18QYD90alHoCTiqURo",
+      "title": "MoveMakeMagic Nasjonalgalleriet Oslo",
+      "description": null,
+      "date": "2026-12-20",
+      "time": "11:00",
+      "endTime": null,
+      "location": "Nasjonalgalleriet, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/movemakemagic-nasjonalgalleriet-oslo-tickets-VDS8ZY?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/movemakemagic-nasjonalgalleriet-oslo-tickets-VDS8ZY?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-LvZ18QY1t-b-J1Iu8mGhq",
+      "title": "Jazz på Nasj: Henning Kraggerud og Jacob Young",
+      "description": null,
+      "date": "2026-12-20",
+      "time": "15:00",
+      "endTime": null,
+      "location": "Nasjonalgalleriet, Oslo",
+      "categories": [
+        "teater"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/jazz-pa-nasj-henning-kraggerud-og-jacob-young-tickets-3B5DH1?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/jazz-pa-nasj-henning-kraggerud-og-jacob-young-tickets-3B5DH1?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://images.universe.com/903f55c2-4339-4fe8-8cdd-ed6999d28490/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageEmoji": "🎭",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 45,
-    "fetchedAt": "2026-12-04T05:43:21.027Z",
+    "fetchedAt": "2026-12-05T13:59:30.106Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0

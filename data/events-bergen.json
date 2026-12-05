@@ -433,6 +433,28 @@
       "source": "ticketmaster"
     },
     {
+      "id": "tm-Z698xZb_Z1kuSOZ0z",
+      "title": "Donkeyboy",
+      "description": "Røkeriet, USF Verftet Standing tickets Age limit 18 years Bar with beer and wine Photo and audio recording prohibited Please check event date and time on your ticket, doors usually open 1 hour before. Wheelchair and Companion: Guests with a valid companion certificate may bring up to one companion free of charge. The companion does not need a separate ticket. Please go to the ticket check on arrival to register the companion before entering the concert. A valid, publicly issued companion certificate must be brought and presented upon request. Bergen Live (organizer) website and Facebook page",
+      "date": "2027-10-15",
+      "time": "20:00",
+      "endTime": null,
+      "location": "Røkeriet, USF Verftet, Bergen",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/donkeyboy-tickets/373800938?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/donkeyboy-tickets/373800938?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
       "id": "tm-Z698xZb_Z1kvwCAf7",
       "title": "KARPE (DIEM) - OVERTIME/OVERKILL (2000-2028)",
       "description": "Røkeriet, USF Verftet Standing tickets Age limit 18 years Bar with beer and wine Photo and audio recording prohibited Please check event date and time on your ticket, doors usually open 1 hour before. Wheelchair and Companion: Guests with a valid companion certificate may bring up to one companion free of charge. The companion does not need a separate ticket. Please go to the ticket check on arrival to register the companion before entering the concert. A valid, publicly issued companion certificate must be brought and presented upon request. Bergen Live (organizer) website and Facebook page Unauthorized use of phones in the concert area will result in removal. Remember to bring a bank card for purchases at the venue. Thank you for helping create a phone-free experience with Karpe! Read more about Yondr: overyondr.com Due to the phone check-in process, we recommend arriving early; doors open at 7:00 PM.",
@@ -479,10 +501,10 @@
   ],
   "meta": {
     "city": "bergen",
-    "count": 22,
-    "fetchedAt": "2026-12-04T05:43:19.742Z",
+    "count": 23,
+    "fetchedAt": "2026-12-05T13:59:29.238Z",
     "sources": {
-      "ticketmaster": 22,
+      "ticketmaster": 23,
       "scrape": 0
     }
   }

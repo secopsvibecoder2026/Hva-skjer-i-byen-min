@@ -5,7 +5,7 @@
       "title": "Historiske julekonserter",
       "description": "Hør historien bak de gamle julesangene på den historiske julekonserten \"Jeg synger julekvad\" i Skolestua på Aurskog-Høland Bygdetun. Åpen kafè i lærerrommet fra kl 17.30. Velkommen!",
       "date": "2026-12-07",
-      "time": "18:00",
+      "time": null,
       "endTime": null,
       "location": "Aurskog-Høland bygdetun Skolestua",
       "categories": [
@@ -66,7 +66,7 @@
   "meta": {
     "city": "aurskog-holand",
     "count": 3,
-    "fetchedAt": "2026-12-04T05:43:48.550Z",
+    "fetchedAt": "2026-12-05T14:00:02.335Z",
     "sources": {
       "ticketmaster": 3,
       "scrape": 1
