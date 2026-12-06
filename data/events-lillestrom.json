@@ -1,10 +1,10 @@
 {
   "events": [
     {
-      "id": "scrape-gen-scrooge-et-juleeventyr-2026-12-05",
+      "id": "scrape-gen-scrooge-et-juleeventyr-2026-12-06",
       "title": "Scrooge – et juleeventyr",
-      "description": "5. des. – 13. des.\n9 forestillinger",
-      "date": "2026-12-05",
+      "description": "6. des. – 13. des.\n7 forestillinger",
+      "date": "2026-12-06",
       "time": null,
       "endTime": null,
       "location": "Lillestrøm",
@@ -13,48 +13,6 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/15648-scrooge-et-juleeventyr/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/15648-scrooge-et-juleeventyr/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
-      "id": "scrape-gen-jazzkaf-natalie-aldema-sekstett-2026-12-05",
-      "title": "Jazzkafé – Natalie Aldema Sekstett",
-      "description": "Lørdag 5. desember\nkl. 15.00",
-      "date": "2026-12-05",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/16870-jazzkafe-natalie-aldema-sekstett/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/16870-jazzkafe-natalie-aldema-sekstett/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
-      "id": "scrape-gen-stjernenatt-en-julekonsert-med-odd-ren-a-2026-12-05",
-      "title": "Stjernenatt – en julekonsert med Odd René Andersen",
-      "description": "Lør. 5. des.\n2 forestillinger",
-      "date": "2026-12-05",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17445-stjernenatt-en-julekonsert-med-odd-rene-andersen/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17445-stjernenatt-en-julekonsert-med-odd-rene-andersen/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -1560,11 +1518,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 79,
-    "fetchedAt": "2026-12-05T13:59:50.338Z",
+    "count": 77,
+    "fetchedAt": "2026-12-06T14:10:48.631Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 87
+      "scrape": 85
     }
   }
 }
