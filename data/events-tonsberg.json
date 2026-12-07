@@ -9,8 +9,7 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -157,8 +156,7 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -365,7 +363,7 @@
   "meta": {
     "city": "tonsberg",
     "count": 17,
-    "fetchedAt": "2026-12-06T14:10:50.134Z",
+    "fetchedAt": "2026-12-07T16:39:46.758Z",
     "sources": {
       "ticketmaster": 17,
       "scrape": 0

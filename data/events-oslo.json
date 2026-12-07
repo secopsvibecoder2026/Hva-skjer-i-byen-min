@@ -1,49 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z16vfbOz0g",
-      "title": "Tønes, I år gjør me det heilt enkelt",
-      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "endTime": null,
-      "location": "Rockefeller, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/tones-i-ar-gjor-me-det-heilt-enkelt-tickets/1518838935?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/tones-i-ar-gjor-me-det-heilt-enkelt-tickets/1518838935?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/ba0/0acaf7a7-3977-4358-ada2-40e883a1fba0_RETINA_PORTRAIT_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z16vJACbFf",
-      "title": "ROM i herberget",
-      "description": "Rom i Herberget For ellevte år på rad inviterer Solfrid Molland og Gjertruds sigøynerorkester til en stemningsfull og annerledes julekonsert sammen med HjerteRom-koret. Konserten er en hyllest til styrken og spiritualiteten i den romske musikken. Vi får høre norske og østeuropeiske julesanger i tillegg til ildfull og vakker tradisjonell sigøynermusikk. Julens budskap og historien om et fattig par som mangler husrom veves varsomt inn i vår egen tid. Erik Hillestad har skrevet sangen <> spesielt til konserten. Gjertruds sigøynerorkester (GSO) er et fyrverkeri av et live-band og Solfrid Molland har et sterkt nærvær på scenen. Men høydepunktet for mange er likevel opptredenen til HjerteRom-koret med romske kvinner fra Romania som lever av å tigge på gata i Oslo. Årets gjesteartist er sanger og gitarist Kristian Blink, en unik artist med tater/romani-bakgrunn. Mer om utøverne: Gjertruds sigøynerorkester (GSO) har fordypet seg i ungarsk, russisk og rumensk sigøynermusikk i over 30 år. De har tilegnet seg musikken i direkte møte med sigøynermusikere i Budapest og samarbeider fast med en av de beste ungarske cimbalom-spillerne i Ungarn; Ernest Bango. I tillegg til syv egne utgivelser, har ensemblet spilt inn jiddisch musikk med Bente Kahan, tatermusikk med Elias Akselsen, Chopins Mazurka med komponist og pianist Nils Henrik Asheim, sigøynersanger med Britt Synnøve Johansen og spiller konserter med Helge Jordal. Ensemblet mottar ensemblestøtte fra Norsk kulturråd. Solfrid Molland er sanger, pianist og komponist, og har gitt ut fire album ved Kirkelig Kulturverksted. Solfrid vokste opp med russisk folkemusikk og europeisk kunstmusikk. På reise som gatemusiker i Europa lærte hun sigøynersanger av romske musikere og komponerte musikk til ulike europeiske katedraler. Denne musikken ga hun ut ved KKV i sammen med det rumenske ensemblet Taraf de Haidouks, romske gatemusikere og HjerteRom koret. Hun ble tildelt Oslo Bys Kunstnerpris for dette arbeidet. HjerteRom-koret består av tolv kvinner fra Romania med søstrene Simona og Lidia Vaduva i spissen. Koret sang på Solfrid Mollands album Musikken er Mitt Fedreland i 2014 og har siden opptrådt med henne på konserter på alt fra Holocaustsenteret til Henie Onstad kunstsenter. Våren 2027 skal de ha egen konsert på Riksscenen.",
-      "date": "2026-12-06",
-      "time": "18:30",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/rom-i-herberget-tickets/1985398214?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/rom-i-herberget-tickets/1985398214?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16vAd0YZe",
       "title": "Blow",
       "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's. Read the organizer's terms of purchase here. See www.rockefeller.no for the complete program.. Practical information about the concerts can be found here. The nearest transport hub is Storgata and/or Jernbanetorget. See ruter.no for more info.",
@@ -511,6 +468,28 @@
       "source": "ticketmaster"
     },
     {
+      "id": "tm-Z698xZb_Z16v8v7y-v",
+      "title": "Natt i Desember // Knut Reiersrud og Iver Kleive (UTSOLGT)",
+      "description": "Etter fjorårets suksess med to utsolgte konserter kommer de tilbake med julekonserten \"Natt i Desember\" til Kulturkirken Jakob! Natt i Desember har hvert år siden albumet ble gitt ut i 2018, sørget for at publikum kommer skikkelig i julestemning. Iver Kleive (orgel) og Knut Reiersrud (gitarer og oud) har mange års erfaring med å lage mektig lyd i katedraler. Mange husker deres utgivelser <>, <> og <> som vakre bautaer over møtet mellom europeisk kirkemusikk og afroamerikansk rytmikk og tonefølelse. <> (KKV 2018) er juleversjonen: Meningstunge, stemningsskapende versjoner av velkjente julesanger. På repertoaret står blant annet <>, <>, <>, <> og <>. Den nyskrevne <> av Iver Kleive og en jiddisk folkemelodi som her har tittelen <> har også fått plass. Velkommen til årets julekonsert i Kulturkirken Jakob",
+      "date": "2026-12-13",
+      "time": "19:30",
+      "endTime": null,
+      "location": "Kulturkirken Jakob, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/natt-i-desember-knut-reiersrud-og-iver-kleive-utsolgt--tickets/1401139841?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/natt-i-desember-knut-reiersrud-og-iver-kleive-utsolgt--tickets/1401139841?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
       "id": "tm-LvZ18QYvVoe19-_8YZUGn",
       "title": "Synne Sørgjerd Juleshow EKSTRAKONSERT",
       "description": null,
@@ -896,7 +875,7 @@
     {
       "id": "tm-Z698xZb_Z16vuofd3K",
       "title": "NEXT vol. 8",
-      "description": "Quick Style Studio presents what they have been working on throughout the autumn. Get ready for a world-class dance performance! Event time / Show starts: 16:00\\ Doors open: 30 minutes before the show Duration: 110 minutes\\ Bar service: Beer / Wine Age limit: No age limit\\ Companion ticket: Same price as a regular ticket Getting there: A 3-minute walk from Majorstuen metro, tram and bus stops\\ Wheelchair accessible: Yes Parking: No parking available",
+      "description": "Quick Style Studio presents what they have been working on throughout the autumn. Get ready for a world-class dance performance! Event time / Show starts: 16:00\\ Doors open: 30 minutes before the show Duration: 110 minutes\\ Bar service: Beer / Wine Age limit: No age limit\\ Companion ticket: Same price as a regular ticket Getting there: A 3-minute walk from Majorstuen metro, tram and bus stops\\ Wheelchair accessible: Yes Parking: No parking available IMPORTANT If you cannot attend and would like a refund, you must request one through your Ticketmaster account: - Log in to your account at www.ticketmaster.no. - Select the order you would like refunded. - Click \"Need help with this order?\" and follow the refund instructions. Refund deadline: 19 December 2026 Tickets paid for by card, Vipps, Klarna or PayPal will be refunded to the card or account used for the purchase once a refund has been requested. For tickets paid for with a gift card, Ticketmaster will need your bank account details to transfer the refund. If you purchased your tickets at a local box office or another point of sale, please contact that location to request a refund. Due to high demand, it may take up to 30 days from the date your request is submitted for the money to be returned. Please note: Service fees and additional purchases are non-refundable.****",
       "date": "2026-12-20",
       "time": "16:00",
       "endTime": null,
@@ -953,12 +932,55 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1kAM-3Pf",
+      "title": "Julekonsert med Lewi Bergrud og Garness",
+      "description": "Velkommen til julekonsert med Lewi Bergrud og Garness! Søskenduoen Garness skapte begeistring med julealbumet <> -- en varmt, lekent og personlig samling julesanger som fikk strålende mottakelse i rikspressen. Siden den gang har duoen fra Vestlandet reist landet rundt og skapt stemningsfulle julekonserter for publikum i alle aldre. Lewi Bergrud har gjennom mange år markert seg som en av landets mest aktive turnerende artister. Hans sterke tolkning av <> på totendialekt -- <> -- har blitt en julefavoritt for mange. Sammen inviterer Lewi og Garness til en musikalsk og nær julekonsert fylt av håp, varme og spilleglede, med barnet i krybben i sentrum. Sammen med publikum skaper de en kveld smekkfull av både vestlandsk og totensk julestemning. Dette blir en kveld med sterke tekster, vakre harmonier og historier du vil huske. Velkommen på konsert",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "endTime": null,
+      "location": "Kulturkirken Jakob, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/julekonsert-med-lewi-bergrud-og-garness-tickets/177852954?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/julekonsert-med-lewi-bergrud-og-garness-tickets/177852954?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16v3bvoae",
+      "title": "Oslo Ess",
+      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's. Read the organizer's terms of purchase here. See www.rockefeller.no for the complete program.. Practical information about the concerts can be found here. The nearest transport hub is Storgata and/or Jernbanetorget. See ruter.no for more info.",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Rockefeller, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/oslo-ess-tickets/1498051242?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/oslo-ess-tickets/1498051242?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/1bb/43c8d9f7-42f8-4674-881d-cb5b082f11bb_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
-    "count": 45,
-    "fetchedAt": "2026-12-06T14:10:35.570Z",
+    "count": 46,
+    "fetchedAt": "2026-12-07T16:39:32.607Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0

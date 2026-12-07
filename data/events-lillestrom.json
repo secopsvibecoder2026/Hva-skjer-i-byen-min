@@ -1,44 +1,6 @@
 {
   "events": [
     {
-      "id": "scrape-gen-scrooge-et-juleeventyr-2026-12-06",
-      "title": "Scrooge – et juleeventyr",
-      "description": "6. des. – 13. des.\n7 forestillinger",
-      "date": "2026-12-06",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/15648-scrooge-et-juleeventyr/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/15648-scrooge-et-juleeventyr/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
-      "id": "scrape-gen-christmas-with-nordic-tenors-2026-12-06",
-      "title": "Christmas with Nordic Tenors",
-      "description": "Søndag 6. desember\nkl. 18.00",
-      "date": "2026-12-06",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17289-christmas-with-nordic-tenors/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17289-christmas-with-nordic-tenors/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
       "id": "scrape-gen-didrik-solli-tangen-o-helga-natt-2026-12-07",
       "title": "Didrik Solli-Tangen – O helga natt",
       "description": "Få billetter igjen",
@@ -77,9 +39,28 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-scrooge-et-juleeventyr-2026-12-10",
+      "title": "Scrooge – et juleeventyr",
+      "description": "10. des. – 13. des.\n6 forestillinger",
+      "date": "2026-12-10",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/15648-scrooge-et-juleeventyr/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/15648-scrooge-et-juleeventyr/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-sven-ingvars-jubileumskonsert-2026-12-10",
       "title": "Sven Ingvars jubileumskonsert",
-      "description": "Torsdag 10. desember\nkl. 19.00",
+      "description": "Få billetter igjen",
       "date": "2026-12-10",
       "time": null,
       "endTime": null,
@@ -240,7 +221,7 @@
     {
       "id": "scrape-gen-maja-lunde-og-lisa-aisatos-sn-s-steren-e-2026-12-20",
       "title": "Maja Lunde og Lisa Aisatos «Snøsøsteren – en julefortelling»",
-      "description": "Få billetter igjen",
+      "description": "20. des. – 21. des.\n4 forestillinger",
       "date": "2026-12-20",
       "time": null,
       "endTime": null,
@@ -454,6 +435,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-temakveld-polsk-aften-2027-01-27",
+      "title": "Temakveld – Polsk aften",
+      "description": "Onsdag 27. januar 2027\nkl. 18.00",
+      "date": "2027-01-27",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18507-temakveld-polsk-aften/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18507-temakveld-polsk-aften/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-ivana-uten-baller-2027-01-28",
       "title": "Ivana uten baller",
       "description": "Torsdag 28. januar 2027\nkl. 19.00",
@@ -513,7 +513,7 @@
     {
       "id": "scrape-gen-christer-bettan-sammen-igjen-2027-01-30",
       "title": "Christer & Bettan – Sammen igjen",
-      "description": "Lørdag 30. januar 2027\nkl. 18.00",
+      "description": "Få billetter igjen",
       "date": "2027-01-30",
       "time": null,
       "endTime": null,
@@ -1497,6 +1497,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-christmas-with-nordic-tenors-2027-12-02",
+      "title": "Christmas with Nordic Tenors",
+      "description": "Torsdag 2. desember 2027\nkl. 18.00",
+      "date": "2027-12-02",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18013-christmas-with-nordic-tenors/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18013-christmas-with-nordic-tenors/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-n-tteknekkeren-symphony-of-lights-2027-12-21",
       "title": "Nøtteknekkeren – Symphony of Lights",
       "description": "Tirsdag 21. desember 2027\nkl. 19.00",
@@ -1518,11 +1537,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 77,
-    "fetchedAt": "2026-12-06T14:10:48.631Z",
+    "count": 78,
+    "fetchedAt": "2026-12-07T16:39:45.473Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 85
+      "scrape": 86
     }
   }
 }
