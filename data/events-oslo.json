@@ -1,49 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z16vAd0YZe",
-      "title": "Blow",
-      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's. Read the organizer's terms of purchase here. See www.rockefeller.no for the complete program.. Practical information about the concerts can be found here. The nearest transport hub is Storgata and/or Jernbanetorget. See ruter.no for more info.",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "endTime": null,
-      "location": "John Dee, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/blow-tickets/1143930002?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/blow-tickets/1143930002?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/c7a/2f3c3cf9-4d53-4331-815b-ad22e9084c7a_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z16vGY7Ope",
-      "title": "Mørketidskonsert med Akerselva Kvinnekor",
-      "description": "Mørketidskonserten er blitt en juletradisjon for mange som ikke går på julekonsert. Når det er mørkt ute, samles vi i lyset inne. Akerselva kvinnekor er et feministisk og sosialistisk kor med varierte sanger. I en urolig verden vil vi synge for fred. I år samler koret alle sangene vi har sunget om fred, kvinnekamp og frihet gjennom våre ti år som kor. Velkommen til Mørketidskonsert - fredssang spesial! Dirigent: Sølvi Elise Halvorsen>> Dørene åpner 19:00, konsertstart 20:00. Ledsagerbilletter: Ledsager går gratis dersom de viser ledsagerbevis. Personen med ledsager kjøper normal billett. Send en mail til jakob(at)kkv.no hvis du har spørsmål eller kommer med rullestol.",
-      "date": "2026-12-07",
-      "time": "20:00",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/morketidskonsert-med-akerselva-kvinnekor-tickets/1330120582?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/morketidskonsert-med-akerselva-kvinnekor-tickets/1330120582?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-LvZ18QR5-RvQwnXbVa0-S",
       "title": "NASJONALE LESEFAVORITTER PÅ NASJONALGALLERIET",
       "description": null,
@@ -975,12 +932,33 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16vxAPV3b",
+      "title": "Iver Kleive // Hyrdenes tilbedelse",
+      "description": "<> er Iver Kleive i fri utfoldelse, fabulerende over enkle og vakre julesanger. Improvisasjonene ble til i sene desembertimer på flygelet i Kulturkirken Jakob med et lyssatt alterbilde som inspirasjon. En sen nattetime --- 20. desember, fire dager før julaften, kan du få oppleve Kleives improvisasjoner live i det samme rommet de ble skapt i. Velkommen!",
+      "date": "2026-12-20",
+      "time": "21:30",
+      "endTime": null,
+      "location": "Kulturkirken Jakob, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/iver-kleive-hyrdenes-tilbedelse-tickets/1885974498?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/iver-kleive-hyrdenes-tilbedelse-tickets/1885974498?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
-    "count": 46,
-    "fetchedAt": "2026-12-07T16:39:32.607Z",
+    "count": 45,
+    "fetchedAt": "2026-12-08T16:13:20.559Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0

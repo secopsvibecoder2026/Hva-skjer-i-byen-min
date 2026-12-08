@@ -1,27 +1,6 @@
 {
   "events": [
     {
-      "id": "scrape-gen-historiske-julekonserter-2026-12-07",
-      "title": "Historiske julekonserter",
-      "description": "Hør historien bak de gamle julesangene på den historiske julekonserten \"Jeg synger julekvad\" i Skolestua på Aurskog-Høland Bygdetun. Åpen kafè i lærerrommet fra kl 17.30. Velkommen!",
-      "date": "2026-12-07",
-      "time": null,
-      "endTime": null,
-      "location": "Aurskog-Høland bygdetun Skolestua",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "//mia.no/ahbygdetun/historiske-julekonserter",
-      "affiliateUrl": "//mia.no/ahbygdetun/historiske-julekonserter?ref=hvaSkjerIByenMin",
-      "imageUrl": "https://ems.dimu.org/image/069ENsfNQxLJ3?dimension=600x600",
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
       "id": "tm-LvZ18Qiy1x9JkkblWrEZi",
       "title": "Sangkoret Øyerens julekonsert",
       "description": null,
@@ -65,8 +44,8 @@
   ],
   "meta": {
     "city": "aurskog-holand",
-    "count": 3,
-    "fetchedAt": "2026-12-07T16:39:58.358Z",
+    "count": 2,
+    "fetchedAt": "2026-12-08T16:13:53.498Z",
     "sources": {
       "ticketmaster": 3,
       "scrape": 1
