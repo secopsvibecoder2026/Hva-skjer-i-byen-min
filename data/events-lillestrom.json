@@ -240,7 +240,7 @@
     {
       "id": "scrape-gen-n-tteknekkeren-symphony-of-lights-2026-12-21",
       "title": "Nøtteknekkeren – Symphony of Lights",
-      "description": "Få billetter igjen",
+      "description": "Mandag 21. desember\nkl. 19.00",
       "date": "2026-12-21",
       "time": null,
       "endTime": null,
@@ -1320,6 +1320,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-ufred-foredrag-med-sne-seierstad-2027-06-14",
+      "title": "Ufred – Foredrag med Åsne Seierstad",
+      "description": "Mandag 14. juni 2027\nkl. 19.00",
+      "date": "2027-06-14",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18572-ufred-foredrag-med-asne-seierstad/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18572-ufred-foredrag-med-asne-seierstad/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-for-the-heart-band-med-elvis-the-last-bo-2027-06-26",
       "title": "For The Heart Band med «Elvis – The Last Bow»",
       "description": "Lørdag 26. juni 2027\nkl. 18.00",
@@ -1370,6 +1389,25 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18571-manfred-manns-earth-band/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18571-manfred-manns-earth-band/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
+      "id": "scrape-gen-en-kveld-med-karoline-og-sigvart-2027-09-19",
+      "title": "En kveld med Karoline og Sigvart",
+      "description": "Søndag 19. september 2027\nkl. 18.00",
+      "date": "2027-09-19",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18516-en-kveld-med-karoline-og-sigvart/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18516-en-kveld-med-karoline-og-sigvart/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -1535,6 +1573,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-adam-douglas-an-american-holiday-27-2027-12-12",
+      "title": "Adam Douglas – An American Holiday 27",
+      "description": "Søndag 12. desember 2027\nkl. 18.30",
+      "date": "2027-12-12",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18322-adam-douglas-an-american-holiday-27/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18322-adam-douglas-an-american-holiday-27/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-didrik-solli-tangen-o-helga-natt-2027-12-16",
       "title": "Didrik Solli-Tangen – O helga natt",
       "description": "Torsdag 16. desember 2027\nkl. 18.00",
@@ -1575,11 +1632,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 80,
-    "fetchedAt": "2026-12-08T16:13:39.040Z",
+    "count": 83,
+    "fetchedAt": "2026-12-09T18:41:17.165Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 89
+      "scrape": 93
     }
   }
 }

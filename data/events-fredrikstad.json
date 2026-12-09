@@ -1,11 +1,78 @@
 {
-  "events": [],
+  "events": [
+    {
+      "id": "tm-LvZ18Qsr0CuTXahYYO7ko",
+      "title": "Bakpå Presenterer Ubåt & Pablo @ Savoy Terrasse",
+      "description": null,
+      "date": "2027-01-29",
+      "time": "20:00",
+      "endTime": null,
+      "location": "Savoy Terrasse, Fredrikstad",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/bakpa-presenterer-ubat-pablo-savoy-terrasse-tickets-5N38T6?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/bakpa-presenterer-ubat-pablo-savoy-terrasse-tickets-5N38T6?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-LvZ18QsrJuRXnCulxO7-f",
+      "title": "Bakpå Presenterer KCP @ Savoy Terrasse",
+      "description": null,
+      "date": "2027-02-26",
+      "time": "20:00",
+      "endTime": null,
+      "location": "Savoy Terrasse, Fredrikstad",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/bakpa-presenterer-kcp-savoy-terrasse-tickets-DSVG3T?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/bakpa-presenterer-kcp-savoy-terrasse-tickets-DSVG3T?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-LvZ18QsrERDO6tlhNXWAn",
+      "title": "Bakpå Presenterer Ken Ring @ Savoy Terrasse",
+      "description": null,
+      "date": "2027-05-28",
+      "time": "20:00",
+      "endTime": null,
+      "location": "Savoy Terrasse, Fredrikstad",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/bakpa-presenterer-ken-ring-savoy-terrasse-tickets-VP4KG1?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/bakpa-presenterer-ken-ring-savoy-terrasse-tickets-VP4KG1?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://images.universe.com/f6f2082c-8b5c-4c60-8cb7-804893470d43/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    }
+  ],
   "meta": {
     "city": "fredrikstad",
-    "count": 0,
-    "fetchedAt": "2026-11-28T13:53:37.257Z",
+    "count": 3,
+    "fetchedAt": "2026-12-09T18:41:14.188Z",
     "sources": {
-      "ticketmaster": 1,
+      "ticketmaster": 3,
       "scrape": 0
     }
   }
