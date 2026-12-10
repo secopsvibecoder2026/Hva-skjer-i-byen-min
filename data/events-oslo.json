@@ -1,88 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z16vZz8I_e",
-      "title": "Zimmermann - Julekonsert (UTSOLGT)",
-      "description": "Zimmermann legger ut på juleturné Etter en sommer fylt med festivaler er Zimmermann klar for å skru opp julestemningen. Til vinteren legger han ut på juleturné og spiller i 16 byer over hele landet. Julekonsertene har blitt en tradisjon for den 26 år gamle artisten. De siste tre årene har han spilt for utsolgte hus, og hvert år har konserten fått vokse litt. I 2023 sto han alene på scenen med gitaren. Året etter fikk han med seg en gitarist, før en pianist også ble en del av laget i 2025. Nå tar han julekonserten videre rundt i landet. \"Det som er så magisk ved å reise rundt på juleturné, er at vi får møte publikum på så nært hold! Jeg elsker å gjøre akustiske versjoner av låtene og la tekstene få enda bedre plass. Dessuten har alle glede av å samles rundt musikken i årets mørkeste tid. Det jeg merket de siste årene. Dette skal bli så gøy!\">>, sier Amund Zimmermann Siden debuten med <> i 2022 har det gått fort for sandefjordingen. Låten lå 16 uker på A-lista til NRK P1, og siden har han gitt ut låter som <>, <> og <>. Debutalbumet In medias res ble nominert til Spellemannprisen for <<Årets gjennombrudd>>, og i 2025 solgte han over 10.000 konsertbilletter. På kort tid har han rukket å bli publikumsfavoritt, og i august slapp han <> sammen med selveste Bjørn Eidsvåg. Duetten gikk rett til topps på den norske singellista. Med låter som spenner fra drømmende og sentimentale ballader til fengende poplåter, har historiefortelling blitt en viktig del av uttrykket hans. Det er låter som inviterer til både allsang og de litt stillere øyeblikkene. Det blir en nær og intim kveld, der julemusikk møter egne låter og historier. Publikum får høre både julefavoritter og det Amund selv kaller <> -- låter fra hans eget repertoar. Aldersgrense: 18 år Sittende/stående konsert: Sittende Dørene åpner 60 minutter før konserten begynner.",
-      "date": "2026-12-09",
-      "time": "21:00",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/zimmermann-julekonsert-utsolgt--tickets/1038428642?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/zimmermann-julekonsert-utsolgt--tickets/1038428642?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/25b/4b758bd7-7173-4d13-83dd-7fda8381225b_TABLET_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-LvZ18QYMWeQALNfnP2CED",
-      "title": "TRALL JULEFESTIVAL",
-      "description": null,
-      "date": "2026-12-10",
-      "time": "06:00",
-      "endTime": null,
-      "location": "Trall Bar & Kulturscene, Oslo",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.universe.com/events/trall-julefestival-tickets-P64HR9?ref=ticketmaster",
-      "affiliateUrl": "https://www.universe.com/events/trall-julefestival-tickets-P64HR9?ref=ticketmaster&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/c/c0e/4d055cc1-d072-4c50-b15f-b65c785dcc0e_105341_RETINA_PORTRAIT_16_9.jpg",
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z16vQ91dfA",
-      "title": "Makosir",
-      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "endTime": null,
-      "location": "Sentrum Scene, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/makosir-tickets/1697283505?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/makosir-tickets/1697283505?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/85e/419737ef-b0e0-46ca-983d-3d07f6a3785e_RETINA_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-LvZ18QmsOVfHSyexxv8VY",
-      "title": "FUNKED UP XMAS / so flye & friends",
-      "description": null,
-      "date": "2026-12-10",
-      "time": "21:00",
-      "endTime": null,
-      "location": "Angst Bar, Oslo",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.universe.com/events/funked-up-xmas-so-flye-friends-tickets-SXK2FM?ref=ticketmaster",
-      "affiliateUrl": "https://www.universe.com/events/funked-up-xmas-so-flye-friends-tickets-SXK2FM?ref=ticketmaster&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://images.universe.com/ef66ce44-981d-446f-8e85-41b654c1eddb/-/resize/1200x/-/crop/848x848/164,0/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16veeQbq9",
       "title": "Di Derre",
       "description": "Doors Open kl. 19.00. The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's Read the organizer's terms of purchase here. See www.rockefeller.no for the complete program.. Practical information about the concerts can be found here. The nearest transport hub is Storgata and/or Jernbanetorget. See ruter.no for more info.",
@@ -680,20 +598,19 @@
     },
     {
       "id": "tm-Z698xZb_Z1kAI_J8f",
-      "title": "A New York, New York Christmas 2026",
+      "title": "A New York, New York Christmas 2026 (SOLD OUT)",
       "description": "<> startet som en venners-venners fest for eksilnewyorkere i Oslo -- og har utviklet seg til å bli en av landets mest varme og hyggelige juletradisjoner. Under ledelse av Thor-Erik Fjellvang og Felix Peikli serveres en enkel oppskrift: Scene, sal og bar i Kulturkirken Jakob fylles opp med amerikansk jul i musikalsk og flytende form. The usual suspects er tilbake på scenen og vi gleder oss til å se dere igjen! PS -- Denne konserten har solgt ut flere år på rad --- vær tidlig ute!",
       "date": "2026-12-19",
       "time": "18:00",
       "endTime": null,
       "location": "Kulturkirken Jakob, Oslo",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-tickets/168666414?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-tickets/168666414?language=en-us&ref=hvaSkjerIByenMin",
+      "ticketUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-sold-out--tickets/168666414?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-sold-out--tickets/168666414?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
       "imageEmoji": "🎵",
       "sponsored": false,
@@ -717,6 +634,27 @@
       "ticketUrl": "https://www.ticketmaster.no/event/oslo-ess-tickets/905870284?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/oslo-ess-tickets/905870284?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/a/1bb/43c8d9f7-42f8-4674-881d-cb5b082f11bb_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1ko73Ax4",
+      "title": "A New York, New York Christmas 2026",
+      "description": "<> startet som en venners-venners fest for eksilnewyorkere i Oslo -- og har utviklet seg til å bli en av landets mest varme og hyggelige juletradisjoner. Under ledelse av Thor-Erik Fjellvang og Felix Peikli serveres en enkel oppskrift: Scene, sal og bar i Kulturkirken Jakob fylles opp med amerikansk jul i musikalsk og flytende form. The usual suspects er tilbake på scenen og vi gleder oss til å se dere igjen! PS -- Denne konserten har solgt ut flere år på rad --- vær tidlig ute!",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "endTime": null,
+      "location": "Kulturkirken Jakob, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-tickets/444485895?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-tickets/444485895?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
       "imageEmoji": "🎵",
       "sponsored": false,
       "featured": false,
@@ -976,12 +914,76 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16vJ7CkA6",
+      "title": "Christmas with Bach! - Organ recital with Tjark Pinne",
+      "description": "Welcome to a beautiful Christmas concert on Little Christmas Eve, 23 December at 5:00 PM, in Oslo Cathedral. Experience some of the most exquisite Christmas music ever written for the organ by Johann Sebastian Bach, including the Schübler Chorales, the peaceful Pastorella, selected Christmas chorales from the Orgelbüchlein, and unique transcriptions from the Christmas Oratorio. The perfect way to begin the Christmas season in Oslo's magnificent cathedral! Oslo Cathedral has dedicated wheelchair spaces in the south transept. Companions enter free of charge upon presenting a companion certificate. Oslo Cathedral has a ramp and an elevator for step-free access. Please arrive at the main entrance, and our staff will guide you to the wheelchair entrance. A wheelchair-accessible restroom is available by the main entrance. For questions; please call Oslo Cathedral, phone: +47 23629010",
+      "date": "2026-12-23",
+      "time": "17:00",
+      "endTime": null,
+      "location": "Oslo domkirke, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/christmas-with-bach-organ-recital-with-tjark-pinne-tickets/1984386147?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/christmas-with-bach-organ-recital-with-tjark-pinne-tickets/1984386147?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/2ec/dbfd3101-ac2a-4eae-9088-94c8a648b2ec_TABLET_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16vepuAGf",
+      "title": "Juleshow med Dirty Deeds",
+      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
+      "date": "2026-12-27",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Rockefeller, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/juleshow-med-dirty-deeds-tickets/1096345314?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/juleshow-med-dirty-deeds-tickets/1096345314?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/2a1/9fa7a2b0-7dbf-4676-902f-4481415c12a1_TABLET_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16v_yfYqb",
+      "title": "Concert with Consortium Vocale Oslo",
+      "description": "Consortium Vocale, joined by guest performers, brings the Christmas season to a close with Gregorian chant in unison and polyphonic music from both past and present. Performers: Consortium Vocale Oslo. Singers from Oslo Cathedral Choir: Ragnhild Elisabeth Bye Lütken, Mathilde Blichfeldt Mjønes, Ingrid Bjørkøy Strandskogen and Elin Røa Wangen. Marcus André Berg, organ. Consortium Vocale Oslo is a vocal ensemble affiliated with Oslo Cathedral. Founded in 1985, the ensemble has specialized in Gregorian chant since 1998. Consortium Vocale has released seven recordings featuring Gregorian repertoire, including Historia Sancti Olavi, a scholarly reconstruction and complete presentation of the music associated with St. Olaf. The ensemble performs regularly both in Norway and internationally. In addition to appearances throughout Europe, they have in recent years visited Ethiopia, South Korea, and Japan. In November 2026, Consortium Vocale gave concerts and participated in Masses in Perugia and Assisi in connection with the commemoration of the 800th anniversary of the death of St. Francis of Assisi. In 2024, the ensemble took part in Moster 2024, marking the 1,000th anniversary of the Christian Law of Norway. This autumn, they participated in the St. Olaf Festival celebrations in Rome. Consortium Vocale has previously collaborated with musicians including Trio Mediæval, Arve Henriksen, Eivind Aarset, Tord Gustavsen, Rolf Lislevand, and Berit Opheim. On 5 January this year, the ensemble performed Draumkvedet together with Liv Ulvik, Nils Økland, Inga Margrete Aas, and Thomas C. Boysen. Duration: Up to 1 hour and 30 minutes. Accessibility: Oslo Cathedral offers designated wheelchair seating in the south aisle. Companions who hold a companion card may obtain a complimentary companion ticket. The cathedral provides step-free access via a ramp and elevator. Please arrive at the main entrance, where our staff will assist you to the wheelchair-accessible entrance. A wheelchair-accessible restroom is available near the main entrance. For questions or any special accessibility requirements, please contact the organizer, Consortium Vocale Oslo; mail@consortiumvocale.no.",
+      "date": "2027-01-06",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Oslo domkirke, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/concert-with-consortium-vocale-oslo-tickets/1679530758?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/concert-with-consortium-vocale-oslo-tickets/1679530758?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/6ae/e5761978-9b24-44bf-81ea-b9a0dcdd66ae_RETINA_PORTRAIT_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 46,
-    "fetchedAt": "2026-12-09T18:41:04.847Z",
+    "fetchedAt": "2026-12-10T20:34:17.127Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0

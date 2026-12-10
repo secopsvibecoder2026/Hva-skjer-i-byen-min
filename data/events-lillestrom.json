@@ -1,28 +1,9 @@
 {
   "events": [
     {
-      "id": "scrape-gen-kulturkaf-julespesial-med-jenny-jenssen-2026-12-10",
-      "title": "Kulturkafé – Julespesial med Jenny Jenssen",
-      "description": "Torsdag 10. desember\nkl. 12.00",
-      "date": "2026-12-10",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/16640-kulturkafe-julespesial-med-jenny-jenssen/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/16640-kulturkafe-julespesial-med-jenny-jenssen/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
       "id": "scrape-gen-scrooge-et-juleeventyr-2026-12-10",
       "title": "Scrooge – et juleeventyr",
-      "description": "10. des. – 13. des.\n6 forestillinger",
+      "description": "Få billetter igjen",
       "date": "2026-12-10",
       "time": null,
       "endTime": null,
@@ -641,6 +622,25 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18368-folk-som-oss/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18368-folk-som-oss/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
+      "id": "scrape-gen-lego-med-knut-anders-s-rum-2027-02-12",
+      "title": "LEGO med Knut Anders Sørum",
+      "description": "Fredag 12. februar 2027\nkl. 20.00",
+      "date": "2027-02-12",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18018-lego-med-knut-anders-sorum/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18018-lego-med-knut-anders-sorum/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -1535,6 +1535,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-ustoppelig-med-lars-monsen-og-trine-rein-2027-11-07",
+      "title": "Ustoppelig med Lars Monsen og Trine Rein",
+      "description": "Søndag 7. november 2027\nkl. 19.00",
+      "date": "2027-11-07",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18117-ustoppelig-med-lars-monsen-og-trine-rein/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18117-ustoppelig-med-lars-monsen-og-trine-rein/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-svanesj-en-symphony-of-lights-2027-11-17",
       "title": "Svanesjøen – Symphony of lights",
       "description": "Onsdag 17. november 2027\nkl. 19.00",
@@ -1632,11 +1651,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 83,
-    "fetchedAt": "2026-12-09T18:41:17.165Z",
+    "count": 84,
+    "fetchedAt": "2026-12-10T20:34:30.522Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 93
+      "scrape": 94
     }
   }
 }
