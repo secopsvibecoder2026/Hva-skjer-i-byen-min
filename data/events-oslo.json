@@ -1,27 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-LvZ18QYvVoe19-_8YZUGn",
-      "title": "Synne Sørgjerd Juleshow EKSTRAKONSERT",
-      "description": null,
-      "date": "2026-12-14",
-      "time": "19:00",
-      "endTime": null,
-      "location": "Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.universe.com/events/synne-sorgjerd-juleshow-ekstrakonsert-tickets-19RTJ0?ref=ticketmaster",
-      "affiliateUrl": "https://www.universe.com/events/synne-sorgjerd-juleshow-ekstrakonsert-tickets-19RTJ0?ref=ticketmaster&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_PORTRAIT_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16evFeZCp",
       "title": "Tindrande ljos - The Norwegian Girls Choir's Christmas Concerts",
       "description": "Welcome to Tindrande Ljos -- The Norwegian Girls' Choir's Christmas Concerts in Oslo Cathedral! Every year, we envelop our audience in the warmest Christmas atmosphere at our festive Christmas concerts in Oslo Cathedral. For this special occasion, all four of our choirs come together, offering a rich musical journey ranging from the youngest singers in the Junior Choir to the accomplished young women of the Studio Choir. The concert is performed entirely a cappella, allowing the voices to travel directly from heart to heart, touching both audience and singers alike. Two performances will be presented on the same day, at 5:30 p.m. and 7:30 p.m. Conductors: Anne Karin Sundal-Ask and Synnøve Sætre Hveem. Accessibility: Wheelchair spaces are available in the south aisle. Oslo Cathedral offers step-free access via a ramp and elevator. Please arrive at the main entrance, where our ushers will escort you to the wheelchair-accessible entrance. An accessible restroom is available near the main entrance. Companions may obtain a complimentary ticket. Please remember to bring a valid companion card. If you have any questions, please contact the organizer: The Norwegian Girls Choir, www.detnorskejentekor.no, mob. +47 99275969",
@@ -1002,12 +981,33 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1kF079bp",
+      "title": "Stavangerkameratene",
+      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
+      "date": "2027-01-29",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Rockefeller, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/stavangerkameratene-tickets/224117616?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/stavangerkameratene-tickets/224117616?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/1bc/35f2f2c3-d1cc-44b8-a5e8-02b1ce7d91bc_RETINA_PORTRAIT_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 47,
-    "fetchedAt": "2026-12-13T19:42:51.650Z",
+    "fetchedAt": "2026-12-14T21:58:06.775Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0

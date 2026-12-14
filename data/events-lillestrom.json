@@ -1,25 +1,6 @@
 {
   "events": [
     {
-      "id": "scrape-gen-julefantasi-2026-2026-12-14",
-      "title": "Julefantasi 2026",
-      "description": "Mandag 14. desember\nkl. 18.00",
-      "date": "2026-12-14",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17494-julefantasi-2026/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17494-julefantasi-2026/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
       "id": "scrape-gen-for-v-r-jord-en-julekonsert-2026-12-17",
       "title": "For vår jord – en julekonsert",
       "description": "Utsolgt",
@@ -119,7 +100,7 @@
     {
       "id": "scrape-gen-jula-er-her-alexandra-rotan-2026-12-20",
       "title": "Jula er her – Alexandra Rotan",
-      "description": "Få billetter igjen",
+      "description": "Søndag 20. desember\nkl. 19.00",
       "date": "2026-12-20",
       "time": null,
       "endTime": null,
@@ -567,7 +548,7 @@
     {
       "id": "scrape-gen--finn-tre-feil-med-pernille-s-rensen-liv-2027-02-13",
       "title": "«FINN TRE FEIL» med Pernille Sørensen, Live Nelvik og Kristine Riis",
-      "description": "Lørdag 13. februar 2027\nkl. 19.00",
+      "description": "Få billetter igjen",
       "date": "2027-02-13",
       "time": null,
       "endTime": null,
@@ -1587,11 +1568,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 81,
-    "fetchedAt": "2026-12-13T19:43:07.008Z",
+    "count": 80,
+    "fetchedAt": "2026-12-14T21:58:22.548Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 91
+      "scrape": 90
     }
   }
 }
