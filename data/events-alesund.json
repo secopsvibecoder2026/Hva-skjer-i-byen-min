@@ -31,8 +31,7 @@
       "endTime": null,
       "location": "Skutvika Havn, Ålesund",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -70,7 +69,7 @@
   "meta": {
     "city": "alesund",
     "count": 3,
-    "fetchedAt": "2026-12-16T00:55:16.071Z",
+    "fetchedAt": "2026-12-16T15:47:45.962Z",
     "sources": {
       "ticketmaster": 3,
       "scrape": 0

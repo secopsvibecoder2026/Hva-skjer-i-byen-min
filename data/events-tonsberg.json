@@ -157,7 +157,8 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert"
+        "konsert",
+        "uteliv"
       ],
       "priceFrom": null,
       "currency": null,
@@ -178,8 +179,7 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -200,8 +200,7 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -222,7 +221,8 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert"
+        "konsert",
+        "uteliv"
       ],
       "priceFrom": null,
       "currency": null,
@@ -243,8 +243,7 @@
       "endTime": null,
       "location": "Tønsberg",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -306,13 +305,16 @@
       "time": "00:00",
       "endTime": null,
       "location": "Midgardsblot, Horten",
-      "categories": [],
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
       "priceFrom": null,
       "currency": null,
       "ticketUrl": "https://www.ticketmaster.no/event/camp-utgard-camp-ticket-tickets/234752519?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/camp-utgard-camp-ticket-tickets/234752519?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/a/461/5b441f73-9549-4214-9f1f-0475aae20461_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "imageEmoji": "🎪",
+      "imageEmoji": "🎵",
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
@@ -325,16 +327,32 @@
       "time": "00:00",
       "endTime": null,
       "location": "Midgardsblot, Horten",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
+      "categories": [],
       "priceFrom": null,
       "currency": null,
       "ticketUrl": "https://www.ticketmaster.no/event/camp-utgard-tent-ticket-tickets/539923162?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/camp-utgard-tent-ticket-tickets/539923162?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/a/461/5b441f73-9549-4214-9f1f-0475aae20461_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "imageEmoji": "🎵",
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1kvsao_v",
+      "title": "Midgardsblot Weekend Pass",
+      "description": "Experience the ultimate fusion of music, history, and Viking heritage at Midgardsblot, a four-day celebration set in the historic Borre Park, home to the mighty rulers of the Norwegian Vikings. From August 13-16, join us for an unforgettable festival where metal meets mythology, and ancient Viking traditions come to life in a stunning historical setting. Midgardsblot isn't just a festival -- it's an immersive journey into the Viking world. D iscover craft beers at our Beer Festival, explore a Viking village and market, and camp at the scenic beaches of Borre. Experience live Viking battles, guided tours, and exhibitions that will engage the entire family. Midgardsblot offers more than just music -- it's an experience that touches the soul. By combining history, culture, and music, we've created a one-of-a-kind festival that connects the past with the present. Our diverse lineup spans genres that reflect the unique atmosphere we strive to create, appealing to a broad audience seeking more than just a concert. Eventstart : 14:00 HC Companion: Free with valid documentation No age limit For more information see www.midgardsblot.no and Facebook",
+      "date": "2027-08-20",
+      "time": "00:00",
+      "endTime": null,
+      "location": "Midgardsblot, Horten",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/midgardsblot-weekend-pass-tickets/71251641?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/midgardsblot-weekend-pass-tickets/71251641?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/461/5b441f73-9549-4214-9f1f-0475aae20461_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎪",
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
@@ -363,10 +381,10 @@
   ],
   "meta": {
     "city": "tonsberg",
-    "count": 17,
-    "fetchedAt": "2026-12-16T00:55:24.640Z",
+    "count": 18,
+    "fetchedAt": "2026-12-16T15:48:00.307Z",
     "sources": {
-      "ticketmaster": 17,
+      "ticketmaster": 18,
       "scrape": 0
     }
   }

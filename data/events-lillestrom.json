@@ -316,7 +316,7 @@
     {
       "id": "scrape-gen-ivana-uten-baller-2027-01-28",
       "title": "Ivana uten baller",
-      "description": "Torsdag 28. januar 2027\nkl. 19.00",
+      "description": "Få billetter igjen",
       "date": "2027-01-28",
       "time": null,
       "endTime": null,
@@ -1275,6 +1275,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-queen-the-champion-years-2027-09-11",
+      "title": "Queen – The Champion Years",
+      "description": "Lørdag 11. september 2027\nkl. 19.00",
+      "date": "2027-09-11",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17757-queen-the-champion-years/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17757-queen-the-champion-years/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-rundt-et-flygel-trio-safino-og-magnus-ta-2027-09-15",
       "title": "Rundt et flygel – Trio Safino og Magnus Takvam",
       "description": "Onsdag 15. september 2027\nkl. 19.00",
@@ -1287,6 +1306,25 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17714-rundt-et-flygel-trio-safino-og-magnus-takvam/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17714-rundt-et-flygel-trio-safino-og-magnus-takvam/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
+      "id": "scrape-gen-kulturkaf-the-pianomen--2027-09-16",
+      "title": "Kulturkafé – «The Pianomen»",
+      "description": "Torsdag 16. september 2027\nkl. 12.00",
+      "date": "2027-09-16",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17907-kulturkafe-the-pianomen/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17907-kulturkafe-the-pianomen/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -1568,11 +1606,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 80,
-    "fetchedAt": "2026-12-16T00:55:23.003Z",
+    "count": 82,
+    "fetchedAt": "2026-12-16T15:47:58.879Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 90
+      "scrape": 92
     }
   }
 }

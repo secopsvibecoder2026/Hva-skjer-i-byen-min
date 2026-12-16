@@ -73,8 +73,7 @@
       "endTime": null,
       "location": "Kulturkirken Jakob, Oslo",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -95,8 +94,7 @@
       "endTime": null,
       "location": "Sentrum Scene, Oslo",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -222,7 +220,8 @@
       "endTime": null,
       "location": "Kulturkirken Jakob, Oslo",
       "categories": [
-        "konsert"
+        "konsert",
+        "uteliv"
       ],
       "priceFrom": null,
       "currency": null,
@@ -389,7 +388,8 @@
       "endTime": null,
       "location": "Kulturkirken Jakob, Oslo",
       "categories": [
-        "konsert"
+        "konsert",
+        "uteliv"
       ],
       "priceFrom": null,
       "currency": null,
@@ -432,7 +432,8 @@
       "endTime": null,
       "location": "Kulturkirken Jakob, Oslo",
       "categories": [
-        "konsert"
+        "konsert",
+        "uteliv"
       ],
       "priceFrom": null,
       "currency": null,
@@ -497,8 +498,7 @@
       "endTime": null,
       "location": "Kulturkirken Jakob, Oslo",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -992,15 +992,14 @@
       "endTime": null,
       "location": "Unity Arena, Fornebu",
       "categories": [
-        "familie",
-        "barn"
+        "teater"
       ],
       "priceFrom": null,
       "currency": null,
       "ticketUrl": "https://www.ticketmaster.no/event/disney-on-ice-presents-discover-the-magic-tickets/732284808?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/disney-on-ice-presents-discover-the-magic-tickets/732284808?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/e/1f5/45f0e926-e9e6-4e8e-9ac8-58620be631f5_TABLET_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎪",
+      "imageEmoji": "🎭",
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
@@ -1031,7 +1030,7 @@
   "meta": {
     "city": "oslo",
     "count": 48,
-    "fetchedAt": "2026-12-16T00:55:09.168Z",
+    "fetchedAt": "2026-12-16T15:47:39.866Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0

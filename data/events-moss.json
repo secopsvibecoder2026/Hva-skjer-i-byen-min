@@ -9,8 +9,7 @@
       "endTime": null,
       "location": "Verket Scene, Moss",
       "categories": [
-        "konsert",
-        "uteliv"
+        "konsert"
       ],
       "priceFrom": null,
       "currency": null,
@@ -26,7 +25,7 @@
   "meta": {
     "city": "moss",
     "count": 1,
-    "fetchedAt": "2026-12-16T00:55:25.358Z",
+    "fetchedAt": "2026-12-16T15:48:01.034Z",
     "sources": {
       "ticketmaster": 1,
       "scrape": 0
