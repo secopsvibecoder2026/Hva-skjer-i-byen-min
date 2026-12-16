@@ -23,6 +23,28 @@
       "source": "ticketmaster"
     },
     {
+      "id": "tm-Z698xZb_Z16v_AZdCf",
+      "title": "Kamelen",
+      "description": "Røkeriet, USF Verftet Standing tickets Age limit 18 years Bar with beer and wine Photo and audio recording prohibited Please check event date and time on your ticket, doors usually open 1 hour before. Wheelchair and Companion: Guests with a valid companion certificate may bring up to one companion free of charge. The companion does not need a separate ticket. Please go to the ticket check on arrival to register the companion before entering the concert. A valid, publicly issued companion certificate must be brought and presented upon request. Bergen Live (organizer) website and Facebook page",
+      "date": "2027-01-29",
+      "time": "20:00",
+      "endTime": null,
+      "location": "Røkeriet, USF Verftet, Bergen",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/kamelen-tickets/1645003394?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/kamelen-tickets/1645003394?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/03c/c95e3059-f0cc-4f06-afd3-fbfcd347803c_RETINA_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
       "id": "tm-Z698xZb_Z1kbP-Z7U",
       "title": "Erlend Ropstad",
       "description": "Røkeriet, USF Verftet Standing tickets Age limit 18 years Bar with beer and wine Photo and audio recording prohibited Please check event date and time on your ticket, doors usually open 1 hour before. Wheelchair and Companion: Guests with a valid companion certificate may bring up to one companion free of charge. The companion does not need a separate ticket. Please go to the ticket check on arrival to register the companion before entering the concert. A valid, publicly issued companion certificate must be brought and presented upon request. Bergen Live (organizer) website and Facebook page",
@@ -608,10 +630,10 @@
   ],
   "meta": {
     "city": "bergen",
-    "count": 28,
-    "fetchedAt": "2026-12-14T21:58:05.392Z",
+    "count": 29,
+    "fetchedAt": "2026-12-16T00:55:07.828Z",
     "sources": {
-      "ticketmaster": 28,
+      "ticketmaster": 29,
       "scrape": 0
     }
   }
