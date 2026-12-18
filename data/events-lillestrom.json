@@ -1,30 +1,9 @@
 {
   "events": [
     {
-      "id": "scrape-gen-for-v-r-jord-en-julekonsert-2026-12-17",
-      "title": "For vår jord – en julekonsert",
-      "description": "Utsolgt",
-      "date": "2026-12-17",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17037-for-var-jord-en-julekonsert/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17037-for-var-jord-en-julekonsert/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
       "id": "scrape-gen-sporsem-og-brungot-h-y-og-m-rk-2026-12-18",
       "title": "Sporsem og Brungot – Høy og Mørk",
-      "description": "Fredag 18. desember\nkl. 19.00",
+      "description": "Få billetter igjen",
       "date": "2026-12-18",
       "time": null,
       "endTime": null,
@@ -167,6 +146,29 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18431-bittersweet-et-soloshow-av-og-med-vidar-hodnekvam-proveshow/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18431-bittersweet-et-soloshow-av-og-med-vidar-hodnekvam-proveshow/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
+      "id": "scrape-gen-norsk-kinesisk-nytt-rsgalla-for-barn-202-2027-01-17",
+      "title": "Norsk-kinesisk nyttårsgalla for barn 2027",
+      "description": "Søndag 17. januar 2027\nkl. 15.00",
+      "date": "2027-01-17",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [
+        "uteliv",
+        "familie",
+        "barn"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18311-norsk-kinesisk-nyttarsgalla-for-barn-2027/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18311-norsk-kinesisk-nyttarsgalla-for-barn-2027/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -586,7 +588,7 @@
     {
       "id": "scrape-gen-are-sende-osen-vikingtiden-fra-aaaah-til-2027-02-16",
       "title": "Are Sende Osen – Vikingtiden fra aaaah til ååååh",
-      "description": "Tirsdag 16. februar 2027\nkl. 19.00",
+      "description": "Få billetter igjen",
       "date": "2027-02-16",
       "time": null,
       "endTime": null,
@@ -1410,6 +1412,25 @@
       "source": "scrape"
     },
     {
+      "id": "scrape-gen-kulturkaf-bergtatte-2027-10-14",
+      "title": "Kulturkafé – Bergtatte",
+      "description": "Torsdag 14. oktober 2027\nkl. 12.00",
+      "date": "2027-10-14",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17906-kulturkafe-bergtatte/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17906-kulturkafe-bergtatte/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
       "id": "scrape-gen-hanne-s-rvaag-hyller-dolly-parton-2027-10-15",
       "title": "Hanne Sørvaag hyller Dolly Parton",
       "description": "Fredag 15. oktober 2027\nkl. 19.00",
@@ -1606,11 +1627,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 82,
-    "fetchedAt": "2026-12-17T11:26:52.216Z",
+    "count": 83,
+    "fetchedAt": "2026-12-18T10:56:34.077Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 92
+      "scrape": 93
     }
   }
 }

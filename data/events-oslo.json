@@ -1,48 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z16v-NFIpe",
-      "title": "Darling West: Lights – Juleturné 2026 (UTSOLGT)",
-      "description": "Helt siden Darling West gjorde julekonserten <> på NRK i 2022, og med det strømmet inn i hundretusenvis av folks hjem og stuer, har konserten blitt omtalt som like mye fantastisk som legendarisk. Med seg på scenen hadde de gjester som Dagny, Odd Nordstoga, Sivert Høyem og Jarle Bernhoft, og konserten blir sett om igjen av både tidligere og nye seere hvert eneste år. Darling West er kjent for sin evne til å begeistre, og ikke minst sine fantastiske folk-og poplåter, som stadig blir omfavnet av fans, konsertgjengere og media. Med julekonserten viste de også at de har evnen til å bringe fram noe særegent, engasjerende og vakkert med sine tolkninger av de tradisjonelle julesangene, og i 2023 ga de ut julealbumet <> til strålende mottakelse fra publikum og anmeldere. I 2025 fulgte de opp med julelåten <>. I 2026 skal de nok en gang ut på juleturné gjennom det ganske land. En juleturné som allerede begynner å bli en tradisjon, og som har blitt et fast innslag for mange av bandets mange fans. I 2025 var mange av julekonsertene utsolgt, og publikum fikk servert bandets egne låter, og de kjente og kjære julesangene formidlet med varme, sjarm og nærhet. Om du ønsker å finne roen inn mot høytiden, vil du ikke gå glipp av denne kvelden, hvor du vil få oppleve et Darling West som garanterer både julestemning, harmonisang og instrumentale godbiter fra øverste hylle.",
-      "date": "2026-12-17",
-      "time": "18:00",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/darling-west-lights--juleturne-2026-utsolgt--tickets/1863228582?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/darling-west-lights--juleturne-2026-utsolgt--tickets/1863228582?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z1kk9ZE70",
-      "title": "Darling West: Lights – Juleturné 2026 (EKSTRAKONSERT)",
-      "description": "Helt siden Darling West gjorde julekonserten <> på NRK i 2022, og med det strømmet inn i hundretusenvis av folks hjem og stuer, har konserten blitt omtalt som like mye fantastisk som legendarisk. Med seg på scenen hadde de gjester som Dagny, Odd Nordstoga, Sivert Høyem og Jarle Bernhoft, og konserten blir sett om igjen av både tidligere og nye seere hvert eneste år. Darling West er kjent for sin evne til å begeistre, og ikke minst sine fantastiske folk-og poplåter, som stadig blir omfavnet av fans, konsertgjengere og media. Med julekonserten viste de også at de har evnen til å bringe fram noe særegent, engasjerende og vakkert med sine tolkninger av de tradisjonelle julesangene, og i 2023 ga de ut julealbumet <> til strålende mottakelse fra publikum og anmeldere. I 2025 fulgte de opp med julelåten <>. I 2026 skal de nok en gang ut på juleturné gjennom det ganske land. En juleturné som allerede begynner å bli en tradisjon, og som har blitt et fast innslag for mange av bandets mange fans. I 2025 var mange av julekonsertene utsolgt, og publikum fikk servert bandets egne låter, og de kjente og kjære julesangene formidlet med varme, sjarm og nærhet. Om du ønsker å finne roen inn mot høytiden, vil du ikke gå glipp av denne kvelden, hvor du vil få oppleve et Darling West som garanterer både julestemning, harmonisang og instrumentale godbiter fra øverste hylle.",
-      "date": "2026-12-17",
-      "time": "21:00",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/darling-west-lights--juleturne-2026-ekstrakonsert--tickets/197027124?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/darling-west-lights--juleturne-2026-ekstrakonsert--tickets/197027124?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/063/df3e1641-7beb-45f5-991e-1e62fac92063_TABLET_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16v0vbtoA",
       "title": "Seigmen",
       "description": "Doors Open kl. 19.00. The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's Read the organizer's terms of purchase here. See www.rockefeller.no for the complete program.. Practical information about the concerts can be found here. The nearest transport hub is Storgata and/or Jernbanetorget. See ruter.no for more info.",
@@ -1003,12 +961,56 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1k8PbUqA",
+      "title": "Two Door Cinema Club",
+      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
+      "date": "2027-02-05",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Sentrum Scene, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/two-door-cinema-club-tickets/425636745?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/two-door-cinema-club-tickets/425636745?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/29b/313d9036-7439-46ed-ad10-39e861dfe29b_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1k3Aakow",
+      "title": "Shades of Dire Straits",
+      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
+      "date": "2027-02-05",
+      "time": "19:00",
+      "endTime": null,
+      "location": "John Dee, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/shades-of-dire-straits-tickets/485246472?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/shades-of-dire-straits-tickets/485246472?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/d85/480058c0-cb4b-4d1e-9fe2-5049248a3d85_RETINA_PORTRAIT_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 47,
-    "fetchedAt": "2026-12-17T11:26:39.798Z",
+    "fetchedAt": "2026-12-18T10:56:19.840Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0
