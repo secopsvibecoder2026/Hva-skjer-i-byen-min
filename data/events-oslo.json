@@ -1,132 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-LvZ18QYni4bhv5_1lH9TL",
-      "title": "OMG - Temple of the Sun V",
-      "description": null,
-      "date": "2026-12-19",
-      "time": "13:00",
-      "endTime": null,
-      "location": "Nasjonalgalleriet, Oslo",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.universe.com/events/omg-temple-of-the-sun-v-tickets-12SWDC?ref=ticketmaster",
-      "affiliateUrl": "https://www.universe.com/events/omg-temple-of-the-sun-v-tickets-12SWDC?ref=ticketmaster&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_RETINA_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z1kAI_J8f",
-      "title": "A New York, New York Christmas 2026 (SOLD OUT)",
-      "description": "<> startet som en venners-venners fest for eksilnewyorkere i Oslo -- og har utviklet seg til å bli en av landets mest varme og hyggelige juletradisjoner. Under ledelse av Thor-Erik Fjellvang og Felix Peikli serveres en enkel oppskrift: Scene, sal og bar i Kulturkirken Jakob fylles opp med amerikansk jul i musikalsk og flytende form. The usual suspects er tilbake på scenen og vi gleder oss til å se dere igjen! PS -- Denne konserten har solgt ut flere år på rad --- vær tidlig ute!",
-      "date": "2026-12-19",
-      "time": "18:00",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-sold-out--tickets/168666414?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-sold-out--tickets/168666414?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z16vQ4r4FJ",
-      "title": "SALSA PICANTE SPILLER JULEN INN",
-      "description": "Salsa Picante is ready for this year's Christmas tour and is coming to Kulturhuset! With driving rhythms and catchy melodies, all wrapped up in a Latin-inspired sound, it'll be hard to keep your dancing feet still. Rumour has it that we bring the energy both to the stage and the dance floor! So warm up your voice, bring your blister plasters, and join us for a pre-Christmas party you're unlikely to forget! We in Salsa Picante can't wait! Hope to see you there :) Mats Trosholmen (vocals) Elena Eriksen Radulov (vocals) Kardo Kiis (saxophone) Anders Evju (trombone) Elias Rønning (trumpet) Oscar Ramirez (trumpet) Sigurd Lie Søvold (keys) Torjus Norhagen (guitar) Kristen Bratås (bass) Mike Sander Mortensen (percussion) Eirik Sæther (drums) Arrangementstidspunkt/konsertstart : 20:00 Dørene åpner : 60 min før Varighet : 145 min Servering : Alle rettigheter Aldersgrense : 20 Ledsager : Som ordinær pris Rullestol : Ja Parkeringsmuligheter : Nei Arrangørens nettside Facebook",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "endTime": null,
-      "location": "Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/salsa-picante-spiller-julen-inn-tickets/1695795226?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/salsa-picante-spiller-julen-inn-tickets/1695795226?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/689/e178a1c1-ce53-498f-befd-124fa1a7d689_1360541_RETINA_PORTRAIT_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z1k0A-Y17",
-      "title": "Oslo Ess",
-      "description": "Doors Open kl 19:00. The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's. Se www.rockefeller.no for fullstendig program Praktisk info om konsertene finner du her Nærmeste trafikknutepunkt er Storgata og/eller Jernbanetorget. Se ruter.no for mer info.",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "endTime": null,
-      "location": "Rockefeller, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/oslo-ess-tickets/905870284?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/oslo-ess-tickets/905870284?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/1bb/43c8d9f7-42f8-4674-881d-cb5b082f11bb_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z1ko73Ax4",
-      "title": "A New York, New York Christmas 2026",
-      "description": "<> startet som en venners-venners fest for eksilnewyorkere i Oslo -- og har utviklet seg til å bli en av landets mest varme og hyggelige juletradisjoner. Under ledelse av Thor-Erik Fjellvang og Felix Peikli serveres en enkel oppskrift: Scene, sal og bar i Kulturkirken Jakob fylles opp med amerikansk jul i musikalsk og flytende form. The usual suspects er tilbake på scenen og vi gleder oss til å se dere igjen! PS -- Denne konserten har solgt ut flere år på rad --- vær tidlig ute!",
-      "date": "2026-12-19",
-      "time": "21:00",
-      "endTime": null,
-      "location": "Kulturkirken Jakob, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-tickets/444485895?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/a-new-york-new-york-christmas-2026-tickets/444485895?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-LvZ18QYD90alHoCTiqURo",
-      "title": "MoveMakeMagic Nasjonalgalleriet Oslo",
-      "description": null,
-      "date": "2026-12-20",
-      "time": "11:00",
-      "endTime": null,
-      "location": "Nasjonalgalleriet, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.universe.com/events/movemakemagic-nasjonalgalleriet-oslo-tickets-VDS8ZY?ref=ticketmaster",
-      "affiliateUrl": "https://www.universe.com/events/movemakemagic-nasjonalgalleriet-oslo-tickets-VDS8ZY?ref=ticketmaster&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-LvZ18QY1t-b-J1Iu8mGhq",
       "title": "Jazz på Nasj: Henning Kraggerud og Jacob Young",
       "description": null,
@@ -940,12 +814,120 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16eZ3ooje",
+      "title": "Roc Boyz",
+      "description": null,
+      "date": "2027-02-06",
+      "time": "19:30",
+      "endTime": null,
+      "location": "Oslo Spektrum, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/roc-boyz-tickets/2012451702?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/roc-boyz-tickets/2012451702?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/d30/bb5f4204-fc6a-4781-b55e-324b415edd30_RETINA_PORTRAIT_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16vJ6eaPA",
+      "title": "Disney On Ice presents Discover the Magic",
+      "description": "Help Mickey, Minnie, Donald and Goofy find clues as they search for Tinker Bell! The search takes us to wonderful worlds from your Disney and Pixar favorites! Experience the colorful world of Coco, set sail with brave Moana as she saves her island, watch Belle soar over the ice as the enchanted chandelier comes to life, and sing with Elsa in the icy world of Frozen. Be thrilled by Stitch and his funny antics! Make great memories with Aladdin, Toy Story and The Little Mermaid as the search turns into a big celebration! See unityarena.no for more information about this event. Age limits Kids under 2 years old can sit on parents' lap without a ticket. There is no minimum age for the concert, but children under 15 must be accompanied by an adult (as per the Police Act in Bærum Municipality). Wheelchair / Companion To book wheelchair and companion tickets click here Disney On Ice Magical Pass! Add a little extra magic to your experience with the all-new Magical Pass, which includes the best views in the house, a visit with a special Disney star before the show and a collectible lanyard. Limited availability. Make sure you select a Magical Pass seat when purchasing tickets through your chosen ticketing provider. Click here for more information about Magical Pass. Ticket information: Tickets will be available as mobile tickets (QR codes) via the Ticketmaster app and your user account well in advance of the concert (about 14 days). Learn more about delayed delivery of admission passes here. Transport to Unity Arena Use public transportation to Unity Arena. Visit unityarena.no or ruter.no for travel options. General information The organizer reserves the right to deny entry to individuals who refuse personal inspection (this may include a body search and baggage check). See unityarena.no for details about prohibited items. Ejected individuals are not entitled to a ticket refund.",
+      "date": "2027-02-07",
+      "time": "10:30",
+      "endTime": null,
+      "location": "Unity Arena, Fornebu",
+      "categories": [
+        "familie",
+        "barn"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/disney-on-ice-presents-discover-the-magic-tickets/1987089945?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/disney-on-ice-presents-discover-the-magic-tickets/1987089945?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/2ed/4ff4aeff-4831-4878-a390-d559086b12ed_RETINA_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1kvZbEuz",
+      "title": "Gjøkungen // En konsertforestilling for barn",
+      "description": "GJØKUNGEN Ut av et magisk egg klekkes en annerledes fugleunge. Mammafugl og Pappafugl synes hun er altfor stor og altfor bråkete. Men hva betyr det egentlig å være bråkete? Og hvorfor er hun så annerledes? Gjøkungen forlater redet og legger ut på en spennende og musikalsk oppdagelsesferd. Underveis blir hun venner med den lekne hakkespetten Hakke og den gamle, blinde Blues-Ugla. Gjøkungen er en historiefortellende konsert om et dagsaktuelt og viktig tema: hvordan det er å ikke passe inn. Musikken er skrevet av artist, sanger og låtskriver Andrea Rydin, som har med seg jazzmusiker Sebastian Haugen. Sammen tar de publikum med på en reise full av lek, rytmer og magi. Konserten bygger på idé og manus av Katinka Rydin Berge og Knut Alfsen. Agnes Schou har laget scenografi og dukker. Forestillingen er produsert med støtte fra Rikskonsertenes Forundringspakken og Seanse -- senter for kunstproduksjon. Andrea Rydin og Sebastian Haugen har spilt Gjøkungen for flere tusen barn rundt om i landet, i barnehager, i kulturhus og på festivaler. Musikken fra forestillingen kom ut på platen <> av Andrea Rydin i 2023. Den finnes på strømmetjenester og kan gjerne lyttes til både før og etter forestillingen. Dørene åpner: 12:30 Varighet: Ca. 30 min Fotograf: Øyvind Warp",
+      "date": "2027-02-07",
+      "time": "13:00",
+      "endTime": null,
+      "location": "Kulturkirken Jakob, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/gjokungen-en-konsertforestilling-for-barn-tickets/40627378?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/gjokungen-en-konsertforestilling-for-barn-tickets/40627378?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/a9c/6984ab95-a462-4587-912d-5d259ecc9a9c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1ANPS0o",
+      "title": "Catch Your Breath",
+      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
+      "date": "2027-02-10",
+      "time": "18:00",
+      "endTime": null,
+      "location": "John Dee, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/catch-your-breath-tickets/23973911?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/catch-your-breath-tickets/23973911?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/e/a2d/ff5bcb3e-32d7-4788-8b78-b2b55cc0ba2d_RETINA_LANDSCAPE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z1kGeFYrv",
+      "title": "Geirr Lystrups melodiskatt // Groven/Hofseth/Iberg/Slettahjell",
+      "description": "Bendik Hofseth, Helge Iberg, Sigmund Groven og Solveig Slettahjell gir nytt liv til Geirr Lystrups melodier -- i en stemningsfull konsert fylt av varme, ettertanke og musikalsk poesi. Albumslipp! Bare to måneder før folkekjære Geirr Lystrup gikk bort i 2025, ble denne konserten fremført for et fullsatt Hamar kulturhus. Publikum fikk oppleve en meditativ musikalsk reise gjennom Lystrups rikholdige sangskatt, der hans særegne varme, lune humor og melankoli får nye uttrykk hos noen av landets fremste musikere. Konserten springer ut av det som skulle bli Lystrups aller siste prosjekt. I legendariske Rainbow Studio i Oslo samlet tre av hans mangeårige samarbeidspartnere seg: munnspillvirtuosen Sigmund Groven, saksofonisten Bendik Hofseth og pianisten Helge Iberg. Med frie kunstneriske tøyler skapte de personlige og spennende nytolkninger av melodier fra en 50 år lang karriere. Sammen med Solveig Slettahjells uttrykksfulle stemme løftes musikken inn i et nytt klanglandskap, med nærhet, dybde og rom for ettertanke. -- Det er ei ære å få vere med og presentere perler frå skattkista til ein av våre aller finaste og mest allsidige visekunstnarar, sier Sigmund Groven. En varm og vakker hyllest til en av Norges mest folkekjære visekunstnere.",
+      "date": "2027-02-10",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Kulturkirken Jakob, Oslo",
+      "categories": [
+        "konsert",
+        "uteliv"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/geirr-lystrups-melodiskatt-groven-hofseth-iberg-slettahjell-tickets/302230781?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/geirr-lystrups-melodiskatt-groven-hofseth-iberg-slettahjell-tickets/302230781?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/256/af31cae1-4396-44d4-b102-4261df688256_SOURCE",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
-    "count": 44,
-    "fetchedAt": "2026-12-19T10:27:40.274Z",
+    "count": 43,
+    "fetchedAt": "2026-12-20T10:35:03.085Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0
