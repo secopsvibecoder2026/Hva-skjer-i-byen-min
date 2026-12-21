@@ -1,10 +1,10 @@
 {
   "events": [
     {
-      "id": "scrape-gen-maja-lunde-og-lisa-aisatos-sn-s-steren-e-2026-12-20",
+      "id": "scrape-gen-maja-lunde-og-lisa-aisatos-sn-s-steren-e-2026-12-21",
       "title": "Maja Lunde og Lisa Aisatos «Snøsøsteren – en julefortelling»",
-      "description": "20. des. – 21. des.\n4 forestillinger",
-      "date": "2026-12-20",
+      "description": "Utsolgt",
+      "date": "2026-12-21",
       "time": null,
       "endTime": null,
       "location": "Lillestrøm",
@@ -13,44 +13,6 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18122-maja-lunde-og-lisa-aisatos-snososteren-en-julefortelling/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18122-maja-lunde-og-lisa-aisatos-snososteren-en-julefortelling/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
-      "id": "scrape-gen-v-r-fjerde-jul-2026-12-20",
-      "title": "Vår fjerde jul",
-      "description": "Søndag 20. desember\nkl. 17.00",
-      "date": "2026-12-20",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17496-var-fjerde-jul/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17496-var-fjerde-jul/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
-      "id": "scrape-gen-jula-er-her-alexandra-rotan-2026-12-20",
-      "title": "Jula er her – Alexandra Rotan",
-      "description": "Søndag 20. desember\nkl. 19.00",
-      "date": "2026-12-20",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17403-jula-er-her-alexandra-rotan/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17403-jula-er-her-alexandra-rotan/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -108,6 +70,29 @@
       "currency": null,
       "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18431-bittersweet-et-soloshow-av-og-med-vidar-hodnekvam-proveshow/",
       "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18431-bittersweet-et-soloshow-av-og-med-vidar-hodnekvam-proveshow/?ref=hvaSkjerIByenMin",
+      "imageUrl": null,
+      "imageEmoji": "🎪",
+      "sponsored": false,
+      "featured": false,
+      "source": "scrape"
+    },
+    {
+      "id": "scrape-gen-norsk-kinesisk-nytt-rsgalla-for-barn-202-2027-01-17",
+      "title": "Norsk-kinesisk nyttårsgalla for barn 2027",
+      "description": "Søndag 17. januar 2027\nkl. 15.00",
+      "date": "2027-01-17",
+      "time": null,
+      "endTime": null,
+      "location": "Lillestrøm",
+      "categories": [
+        "uteliv",
+        "familie",
+        "barn"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18311-norsk-kinesisk-nyttarsgalla-for-barn-2027/",
+      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18311-norsk-kinesisk-nyttarsgalla-for-barn-2027/?ref=hvaSkjerIByenMin",
       "imageUrl": null,
       "imageEmoji": "🎪",
       "sponsored": false,
@@ -1604,11 +1589,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 82,
-    "fetchedAt": "2026-12-20T10:35:13.131Z",
+    "count": 81,
+    "fetchedAt": "2026-12-21T12:35:31.013Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 92
+      "scrape": 91
     }
   }
 }
