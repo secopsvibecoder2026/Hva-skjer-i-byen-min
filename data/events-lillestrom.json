@@ -1,44 +1,6 @@
 {
   "events": [
     {
-      "id": "scrape-gen-maja-lunde-og-lisa-aisatos-sn-s-steren-e-2026-12-21",
-      "title": "Maja Lunde og Lisa Aisatos «Snøsøsteren – en julefortelling»",
-      "description": "Utsolgt",
-      "date": "2026-12-21",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/18122-maja-lunde-og-lisa-aisatos-snososteren-en-julefortelling/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/18122-maja-lunde-og-lisa-aisatos-snososteren-en-julefortelling/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
-      "id": "scrape-gen-n-tteknekkeren-symphony-of-lights-2026-12-21",
-      "title": "Nøtteknekkeren – Symphony of Lights",
-      "description": "Mandag 21. desember\nkl. 19.00",
-      "date": "2026-12-21",
-      "time": null,
-      "endTime": null,
-      "location": "Lillestrøm",
-      "categories": [],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.lillestrom-kultursenter.no/program/17232-notteknekkeren-symphony-of-lights/",
-      "affiliateUrl": "https://www.lillestrom-kultursenter.no/program/17232-notteknekkeren-symphony-of-lights/?ref=hvaSkjerIByenMin",
-      "imageUrl": null,
-      "imageEmoji": "🎪",
-      "sponsored": false,
-      "featured": false,
-      "source": "scrape"
-    },
-    {
       "id": "scrape-gen-rundt-et-flygel-tine-thing-helseth-med-g-2027-01-13",
       "title": "Rundt et flygel – Tine Thing Helseth med Gunnar Flagstad",
       "description": "Onsdag 13. januar 2027\nkl. 19.00",
@@ -550,7 +512,7 @@
     {
       "id": "scrape-gen-evig-ung-2027-02-19",
       "title": "Evig ung",
-      "description": "Fredag 19. februar 2027\nkl. 19.00",
+      "description": "Få billetter igjen",
       "date": "2027-02-19",
       "time": null,
       "endTime": null,
@@ -1589,11 +1551,11 @@
   ],
   "meta": {
     "city": "lillestrom",
-    "count": 81,
-    "fetchedAt": "2026-12-21T12:35:31.013Z",
+    "count": 79,
+    "fetchedAt": "2026-12-22T12:24:41.854Z",
     "sources": {
       "ticketmaster": 0,
-      "scrape": 91
+      "scrape": 89
     }
   }
 }
