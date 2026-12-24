@@ -1,27 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z16vJ7CkA6",
-      "title": "Christmas with Bach! - Organ recital with Tjark Pinne",
-      "description": "Welcome to a beautiful Christmas concert on Little Christmas Eve, 23 December at 5:00 PM, in Oslo Cathedral. Experience some of the most exquisite Christmas music ever written for the organ by Johann Sebastian Bach, including the Schübler Chorales, the peaceful Pastorella, selected Christmas chorales from the Orgelbüchlein, and unique transcriptions from the Christmas Oratorio. The perfect way to begin the Christmas season in Oslo's magnificent cathedral! Oslo Cathedral has dedicated wheelchair spaces in the south transept. Companions enter free of charge upon presenting a companion certificate. Oslo Cathedral has a ramp and an elevator for step-free access. Please arrive at the main entrance, and our staff will guide you to the wheelchair entrance. A wheelchair-accessible restroom is available by the main entrance. For questions; please call Oslo Cathedral, phone: +47 23629010",
-      "date": "2026-12-23",
-      "time": "17:00",
-      "endTime": null,
-      "location": "Oslo domkirke, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/christmas-with-bach-organ-recital-with-tjark-pinne-tickets/1984386147?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/christmas-with-bach-organ-recital-with-tjark-pinne-tickets/1984386147?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/2ec/dbfd3101-ac2a-4eae-9088-94c8a648b2ec_TABLET_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16vepuAGf",
       "title": "Juleshow med Dirty Deeds",
       "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
@@ -611,15 +590,14 @@
       "endTime": null,
       "location": "Unity Arena, Fornebu",
       "categories": [
-        "familie",
-        "barn"
+        "teater"
       ],
       "priceFrom": null,
       "currency": null,
       "ticketUrl": "https://www.ticketmaster.no/event/disney-on-ice-presents-discover-the-magic-tickets/1987089945?language=en-us",
       "affiliateUrl": "https://www.ticketmaster.no/event/disney-on-ice-presents-discover-the-magic-tickets/1987089945?language=en-us&ref=hvaSkjerIByenMin",
       "imageUrl": "https://s1.ticketm.net/dam/e/2ed/4ff4aeff-4831-4878-a390-d559086b12ed_RETINA_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎪",
+      "imageEmoji": "🎭",
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
@@ -964,12 +942,33 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-LvZ18QY1nz46yGUxr1C0w",
+      "title": "Jazz på Nasj:  Arild Andersen + Jacob Young + Andreas Wildhagen",
+      "description": null,
+      "date": "2027-02-19",
+      "time": "20:00",
+      "endTime": null,
+      "location": "Nasjonalgalleriet, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/jazz-pa-nasj-arild-andersen-jacob-young-andreas-wildhagen-tickets-4XTKG7?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/jazz-pa-nasj-arild-andersen-jacob-young-andreas-wildhagen-tickets-4XTKG7?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://images.universe.com/bf68d7e3-5aa7-4c68-9a28-74eeca81fffc/-/format/jpeg/-/scale_crop/1024x576/center/-/progressive/yes/-/inline/yes/",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 45,
-    "fetchedAt": "2026-12-23T11:59:09.504Z",
+    "fetchedAt": "2026-12-24T12:07:26.874Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0
