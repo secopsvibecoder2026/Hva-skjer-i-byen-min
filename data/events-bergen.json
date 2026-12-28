@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z1kqy88ua",
-      "title": "Fjorden Baby!",
-      "description": "Røkeriet, USF Verftet Standing tickets Age limit 18 years Bar with beer and wine Photo and audio recording prohibited Please check event date and time on your ticket, doors usually open 1 hour before. Wheelchair and Companion: Guests with a valid companion certificate may bring up to one companion free of charge. The companion does not need a separate ticket. Please go to the ticket check on arrival to register the companion before entering the concert. A valid, publicly issued companion certificate must be brought and presented upon request. Bergen Live (organizer) website and Facebook page",
-      "date": "2026-12-27",
-      "time": "20:00",
-      "endTime": null,
-      "location": "Bergen",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/fjorden-baby-tickets/779410349?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/fjorden-baby-tickets/779410349?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/b0f/3d526d99-9100-4219-b72f-315369d9eb0f_RETINA_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16v_AZdCf",
       "title": "Kamelen",
       "description": "Røkeriet, USF Verftet Standing tickets Age limit 18 years Bar with beer and wine Photo and audio recording prohibited Please check event date and time on your ticket, doors usually open 1 hour before. Wheelchair and Companion: Guests with a valid companion certificate may bring up to one companion free of charge. The companion does not need a separate ticket. Please go to the ticket check on arrival to register the companion before entering the concert. A valid, publicly issued companion certificate must be brought and presented upon request. Bergen Live (organizer) website and Facebook page",
@@ -633,10 +611,10 @@
   ],
   "meta": {
     "city": "bergen",
-    "count": 29,
-    "fetchedAt": "2026-12-27T11:35:46.856Z",
+    "count": 28,
+    "fetchedAt": "2026-12-28T13:54:59.910Z",
     "sources": {
-      "ticketmaster": 29,
+      "ticketmaster": 28,
       "scrape": 0
     }
   }

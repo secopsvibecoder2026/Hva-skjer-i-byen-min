@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "id": "tm-Z698xZb_Z16vepuAGf",
-      "title": "Juleshow med Dirty Deeds",
-      "description": "The event has an 18-year age limit with ID requirement. No guardian arrangement. Identification will be checked for all attendees assumed to be under 25. Valid identification includes a physical national ID card, passport, physical driver's license, or a photo ID bank card. Digital identification or photo of identification is not valid identification. The photo on the ID must be easily identifiable as the user's.",
-      "date": "2026-12-27",
-      "time": "19:00",
-      "endTime": null,
-      "location": "Rockefeller, Oslo",
-      "categories": [
-        "konsert",
-        "uteliv"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/juleshow-med-dirty-deeds-tickets/1096345314?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/juleshow-med-dirty-deeds-tickets/1096345314?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/e/2a1/9fa7a2b0-7dbf-4676-902f-4481415c12a1_TABLET_LANDSCAPE_16_9.jpg",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
-    },
-    {
       "id": "tm-Z698xZb_Z16v_yfYqb",
       "title": "Concert with Consortium Vocale Oslo",
       "description": "Consortium Vocale, joined by guest performers, brings the Christmas season to a close with Gregorian chant in unison and polyphonic music from both past and present. Performers: Consortium Vocale Oslo. Singers from Oslo Cathedral Choir: Ragnhild Elisabeth Bye Lütken, Mathilde Blichfeldt Mjønes, Ingrid Bjørkøy Strandskogen and Elin Røa Wangen. Marcus André Berg, organ. Consortium Vocale Oslo is a vocal ensemble affiliated with Oslo Cathedral. Founded in 1985, the ensemble has specialized in Gregorian chant since 1998. Consortium Vocale has released seven recordings featuring Gregorian repertoire, including Historia Sancti Olavi, a scholarly reconstruction and complete presentation of the music associated with St. Olaf. The ensemble performs regularly both in Norway and internationally. In addition to appearances throughout Europe, they have in recent years visited Ethiopia, South Korea, and Japan. In November 2026, Consortium Vocale gave concerts and participated in Masses in Perugia and Assisi in connection with the commemoration of the 800th anniversary of the death of St. Francis of Assisi. In 2024, the ensemble took part in Moster 2024, marking the 1,000th anniversary of the Christian Law of Norway. This autumn, they participated in the St. Olaf Festival celebrations in Rome. Consortium Vocale has previously collaborated with musicians including Trio Mediæval, Arve Henriksen, Eivind Aarset, Tord Gustavsen, Rolf Lislevand, and Berit Opheim. On 5 January this year, the ensemble performed Draumkvedet together with Liv Ulvik, Nils Økland, Inga Margrete Aas, and Thomas C. Boysen. Duration: Up to 1 hour and 30 minutes. Accessibility: Oslo Cathedral offers designated wheelchair seating in the south aisle. Companions who hold a companion card may obtain a complimentary companion ticket. The cathedral provides step-free access via a ramp and elevator. Please arrive at the main entrance, where our staff will assist you to the wheelchair-accessible entrance. A wheelchair-accessible restroom is available near the main entrance. For questions or any special accessibility requirements, please contact the organizer, Consortium Vocale Oslo; mail@consortiumvocale.no.",
@@ -963,12 +941,33 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z698xZb_Z16vow83fx",
+      "title": "Raga Rockers",
+      "description": "The event has standing places in the main hall and reserved seating in the gallery. The event has an 18-year age limit, and valid physical ID is required. No guardian arrangement.",
+      "date": "2027-02-20",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Sentrum Scene, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.ticketmaster.no/event/raga-rockers-tickets/1472412522?language=en-us",
+      "affiliateUrl": "https://www.ticketmaster.no/event/raga-rockers-tickets/1472412522?language=en-us&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/3aa/d9a49300-3bbf-43fc-8dd1-4674c17953aa_SOURCE",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 45,
-    "fetchedAt": "2026-12-27T11:35:47.773Z",
+    "fetchedAt": "2026-12-28T13:55:01.210Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0
