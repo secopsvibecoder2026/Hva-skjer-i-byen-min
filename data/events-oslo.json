@@ -967,7 +967,7 @@
   "meta": {
     "city": "oslo",
     "count": 45,
-    "fetchedAt": "2026-12-28T13:55:01.210Z",
+    "fetchedAt": "2026-12-29T13:18:20.618Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0
