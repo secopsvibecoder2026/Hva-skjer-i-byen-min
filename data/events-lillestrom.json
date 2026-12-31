@@ -436,7 +436,7 @@
     {
       "id": "scrape-gen--finn-tre-feil-med-pernille-s-rensen-liv-2027-02-13",
       "title": "«FINN TRE FEIL» med Pernille Sørensen, Live Nelvik og Kristine Riis",
-      "description": "Få billetter igjen",
+      "description": "Lørdag 13. februar 2027\nkl. 19.00",
       "date": "2027-02-13",
       "time": null,
       "endTime": null,
@@ -1552,7 +1552,7 @@
   "meta": {
     "city": "lillestrom",
     "count": 79,
-    "fetchedAt": "2026-12-30T12:33:30.255Z",
+    "fetchedAt": "2026-12-31T12:52:44.374Z",
     "sources": {
       "ticketmaster": 0,
       "scrape": 89
