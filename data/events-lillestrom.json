@@ -22,7 +22,7 @@
     {
       "id": "scrape-gen-the-queen-ben-elton-musical-we-will-rock-2027-01-14",
       "title": "The Queen & Ben Elton Musical – We Will Rock You – Prøveforestilling",
-      "description": "14. jan. – 15. jan.\n2 forestillinger",
+      "description": "Få billetter igjen",
       "date": "2027-01-14",
       "time": null,
       "endTime": null,
@@ -1747,7 +1747,7 @@
   "meta": {
     "city": "lillestrom",
     "count": 89,
-    "fetchedAt": "2027-01-01T13:24:43.344Z",
+    "fetchedAt": "2027-01-02T11:57:31.375Z",
     "sources": {
       "ticketmaster": 0,
       "scrape": 89

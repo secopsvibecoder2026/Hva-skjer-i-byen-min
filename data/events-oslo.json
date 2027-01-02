@@ -539,6 +539,27 @@
       "source": "ticketmaster"
     },
     {
+      "id": "tm-LvZ18QSrmPYI6ZhOL3cZU",
+      "title": "Simple Music Ensemble. Miyazaki’s Dreams",
+      "description": null,
+      "date": "2027-02-06",
+      "time": "19:00",
+      "endTime": null,
+      "location": "Sentralen, Oslo",
+      "categories": [
+        "konsert"
+      ],
+      "priceFrom": null,
+      "currency": null,
+      "ticketUrl": "https://www.universe.com/events/simple-music-ensemble-miyazaki-s-dreams-tickets-QG8LCB?ref=ticketmaster",
+      "affiliateUrl": "https://www.universe.com/events/simple-music-ensemble-miyazaki-s-dreams-tickets-QG8LCB?ref=ticketmaster&ref=hvaSkjerIByenMin",
+      "imageUrl": "https://s1.ticketm.net/dam/a/30d/15935b01-a467-42cc-a7c2-23eb0031130d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "imageEmoji": "🎵",
+      "sponsored": false,
+      "featured": false,
+      "source": "ticketmaster"
+    },
+    {
       "id": "tm-Z698xZb_Z16eZ3ooje",
       "title": "Roc Boyz",
       "description": null,
@@ -941,33 +962,12 @@
       "sponsored": false,
       "featured": false,
       "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z698xZb_Z16vow83fx",
-      "title": "Raga Rockers",
-      "description": "The event has standing places in the main hall and reserved seating in the gallery. The event has an 18-year age limit, and valid physical ID is required. No guardian arrangement.",
-      "date": "2027-02-20",
-      "time": "19:00",
-      "endTime": null,
-      "location": "Sentrum Scene, Oslo",
-      "categories": [
-        "konsert"
-      ],
-      "priceFrom": null,
-      "currency": null,
-      "ticketUrl": "https://www.ticketmaster.no/event/raga-rockers-tickets/1472412522?language=en-us",
-      "affiliateUrl": "https://www.ticketmaster.no/event/raga-rockers-tickets/1472412522?language=en-us&ref=hvaSkjerIByenMin",
-      "imageUrl": "https://s1.ticketm.net/dam/a/3aa/d9a49300-3bbf-43fc-8dd1-4674c17953aa_SOURCE",
-      "imageEmoji": "🎵",
-      "sponsored": false,
-      "featured": false,
-      "source": "ticketmaster"
     }
   ],
   "meta": {
     "city": "oslo",
     "count": 45,
-    "fetchedAt": "2027-01-01T13:24:30.359Z",
+    "fetchedAt": "2027-01-02T11:57:11.197Z",
     "sources": {
       "ticketmaster": 50,
       "scrape": 0
